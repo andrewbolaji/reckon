@@ -1,8 +1,12 @@
 # Reckon
 
+[![CI](https://github.com/andrewbolaji/reckon/actions/workflows/ci.yml/badge.svg)](https://github.com/andrewbolaji/reckon/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **A business-intelligence platform with an AI copilot.**
 
 Reckon ingests a business's scattered operational data, pipelines it into a warehouse, surfaces dashboards, and lets a non-technical owner ask questions in plain English. Data flows in from three sources: **Aria** (AI voice agent call records), **Stripe** (payment transactions), and **MongoDB** (service job records). Metabase provides self-serve BI alongside the custom React dashboard.
+
+**Run it locally:** `docker-compose up --build` starts the warehouse, the pipeline (with sample data), the API and the dashboard. No cloud account needed. See [Quick Start](#quick-start).
 
 ---
 
