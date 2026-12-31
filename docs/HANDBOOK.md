@@ -8,7 +8,7 @@ A plain-language guide for anyone using or demoing Reckon.
 
 The dashboard surfaces three data streams: **voice agent calls** (from Aria), **payments** (from Stripe), and **service jobs** (from MongoDB). It answers four questions:
 
-1. **How much revenue came in?** The hero panel shows total revenue for the last 30 days. The revenue trend chart shows it day by day. The table breaks it down by service type.
+1. **How much revenue came in?** The hero panel shows total revenue and the dates it covers. The revenue trend chart shows it day by day. The table breaks it down by service type.
 2. **How are calls converting?** The stat boxes show booking rate, booked jobs, escalated calls, and missed calls. The funnel chart shows the daily breakdown.
 3. **Are jobs getting completed?** The hero panel shows completed jobs alongside booked calls, so you can see the booked-to-completed conversion at a glance.
 4. **Is performance improving?** Chips on the stat boxes show rates relative to total calls.

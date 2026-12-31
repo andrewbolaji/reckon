@@ -14,7 +14,7 @@ export default function ServiceTable({ data }) {
         <tr>
           <th>Service</th>
           <th className="col-right">Revenue</th>
-          <th className="col-right">Jobs</th>
+          <th className="col-right">Sales</th>
           <th className="col-right">Avg ticket</th>
         </tr>
       </thead>

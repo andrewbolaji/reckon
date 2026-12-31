@@ -3,6 +3,19 @@ import DotGrid from "./DotGrid.jsx";
 const usd = (n) =>
   "$" + Number(n).toLocaleString("en-US", { maximumFractionDigits: 0 });
 
+const day = (iso) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", {
+    month: "short",
+    day: "numeric",
+    timeZone: "UTC",
+  });
+
+// The API returns everything in the warehouse, so name the dates it covers.
+export const dateRange = (rows) =>
+  rows.length
+    ? `${day(rows[0].payment_date)} to ${day(rows[rows.length - 1].payment_date)}`
+    : "no data yet";
+
 export default function HeroPanel({ summary, revenue }) {
   const totalRevenue = revenue.reduce(
     (sum, r) => sum + Number(r.revenue || 0),
@@ -14,14 +27,10 @@ export default function HeroPanel({ summary, revenue }) {
       <DotGrid />
       <div className="hero-top">
         <span className="hero-wm">Reckon</span>
-        <span className="live">
-          <span className="live-dot" />
-          Live
-        </span>
       </div>
       <div>
         <div className="hero-big num">{usd(totalRevenue)}</div>
-        <div className="hero-cap">Revenue, last 30 days</div>
+        <div className="hero-cap">Revenue, {dateRange(revenue)}</div>
       </div>
       <div className="hero-mini">
         <div>

@@ -33,6 +33,16 @@ class TestRevenueSummary:
         result = tool_revenue_summary(admin_conn, reader_conn, group_by="service")
         assert result["row_count"] > 1
 
+    @pytest.mark.parametrize("group_by", [None, "service"])
+    def test_avg_ticket_is_revenue_over_transactions(
+        self, admin_conn, reader_conn, group_by
+    ):
+        """A day with one sale must not count as much as a day with ten."""
+        result = tool_revenue_summary(admin_conn, reader_conn, group_by=group_by)
+        for row in result["data"]:
+            exact = row["revenue_dollars"] / row["transaction_count"]
+            assert abs(row["avg_ticket_dollars"] - exact) <= Decimal("0.005"), row
+
     def test_by_date_returns_sorted(self, admin_conn, reader_conn):
         result = tool_revenue_summary(admin_conn, reader_conn, group_by="date")
         dates = [r["payment_date"] for r in result["data"]]
@@ -60,6 +70,22 @@ class TestCallFunnel:
     def test_total_calls_positive(self, admin_conn, reader_conn):
         result = tool_call_funnel(admin_conn, reader_conn)
         assert result["data"][0]["total_calls"] > 0
+
+    def test_sentiment_is_per_call_and_skips_unscored_days(self, admin_conn):
+        """A busy day counts for more, and a day with no scores counts for nothing."""
+        with admin_conn.cursor() as cur:  # never committed
+            cur.execute(
+                "UPDATE marts.mart_call_funnel SET avg_sentiment = NULL WHERE "
+                "total_calls = (SELECT max(total_calls) FROM marts.mart_call_funnel)"
+            )
+        days = query(
+            admin_conn,
+            "SELECT avg_sentiment AS score, total_calls AS calls "
+            "FROM marts.mart_call_funnel WHERE avg_sentiment IS NOT NULL",
+        )
+        exact = sum(d["score"] * d["calls"] for d in days) / sum(d["calls"] for d in days)
+        result = tool_call_funnel(admin_conn, admin_conn)
+        assert abs(result["data"][0]["avg_sentiment"] - exact) <= Decimal("0.005")
 
 
 @requires_db
@@ -109,6 +135,14 @@ class TestQueryMarts:
         )
         assert "sql" in result
         assert "mart_revenue" in result["sql"]
+
+    def test_row_cap_cuts_a_larger_result(self, admin_conn, reader_conn):
+        """The table has exactly 100 rows, so only a join can prove the cap."""
+        result = tool_query_marts(
+            admin_conn, reader_conn,
+            "SELECT b.* FROM marts.mart_revenue a CROSS JOIN marts.mart_revenue b LIMIT 5000",
+        )
+        assert result["row_count"] == 100
 
 
 @requires_db
