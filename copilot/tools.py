@@ -146,7 +146,7 @@ def tool_revenue_summary(
                 sum(transaction_count) AS transaction_count,
                 round(sum(revenue_dollars), 2) AS revenue_dollars,
                 round(sum(net_revenue_dollars), 2) AS net_revenue_dollars,
-                round(avg(avg_ticket_dollars), 2) AS avg_ticket_dollars,
+                round(sum(revenue_dollars) / nullif(sum(transaction_count), 0), 2) AS avg_ticket_dollars,
                 sum(refund_count) AS refund_count
             FROM marts.mart_revenue
             {where}
@@ -172,7 +172,7 @@ def tool_revenue_summary(
                 sum(transaction_count) AS transaction_count,
                 round(sum(revenue_dollars), 2) AS revenue_dollars,
                 round(sum(net_revenue_dollars), 2) AS net_revenue_dollars,
-                round(avg(avg_ticket_dollars), 2) AS avg_ticket_dollars,
+                round(sum(revenue_dollars) / nullif(sum(transaction_count), 0), 2) AS avg_ticket_dollars,
                 sum(refund_count) AS refund_count,
                 round(sum(refund_dollars), 2) AS refund_dollars
             FROM marts.mart_revenue
@@ -248,7 +248,7 @@ def tool_call_funnel(
             sum(resolved) AS resolved,
             round(100.0 * sum(booked) / nullif(sum(total_calls), 0), 1) AS booking_rate_pct,
             round(100.0 * sum(escalated) / nullif(sum(total_calls), 0), 1) AS escalation_rate_pct,
-            round(avg(avg_sentiment), 2) AS avg_sentiment,
+            round(sum(avg_sentiment * total_calls) / nullif(sum(case when avg_sentiment is not null then total_calls end), 0), 2) AS avg_sentiment,
             sum(total_jobs) AS total_jobs,
             sum(completed_jobs) AS completed_jobs,
             sum(cancelled_jobs) AS cancelled_jobs

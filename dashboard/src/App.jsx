@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import "./styles/tokens.css";
 import "./styles/dashboard.css";
 import FreshnessBanner from "./components/FreshnessBanner.jsx";
-import HeroPanel from "./components/HeroPanel.jsx";
+import HeroPanel, { dateRange } from "./components/HeroPanel.jsx";
 import KpiCards from "./components/KpiCards.jsx";
 import FunnelChart from "./components/FunnelChart.jsx";
 import RevenueChart from "./components/RevenueChart.jsx";
@@ -108,7 +108,7 @@ export default function App() {
         <div className="box full">
           <div className="box-header">
             <h3 className="box-title">Revenue by service</h3>
-            <span className="box-note">30 days</span>
+            <span className="box-note">{dateRange(revenue)}</span>
           </div>
           <ServiceTable data={services} />
         </div>

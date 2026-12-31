@@ -201,7 +201,11 @@ python -m copilot.cli
 ### Example Sessions
 
 The transcripts below are real, captured by running `python -m copilot.cli` against
-the live warehouse. Every number is verified against a direct SQL query.
+the live warehouse. Every number is verified against a direct SQL query, except the
+average tickets. They were captured when the tool averaged the daily averages. It now
+divides revenue by transactions, and weights sentiment by calls, so a new run shows
+different SQL and these average tickets: $1,627.91 for water heater replacement, which
+is the highest, $1,522.37 for panel upgrade, and $639.58 for the last 30 days.
 
 **What's my booking rate?**
 
@@ -408,6 +412,7 @@ Safety lives in the tools and the database role, not in the prompt:
 
 #### Residual risks (stated honestly)
 
+- **The age is the load, not the build**: the gate reads `_loaded_at` on the raw tables. If a load works and a dbt test then fails, the marts keep their old numbers while the age says new. The failed run raises an alert, but the gate does not see it.
 - **Indirect prompt injection**: if an attacker can write data that ends up in a mart (e.g. a malicious service description), the LLM might follow embedded instructions. No runtime content filter is in place. Mitigation depends on input validation upstream of the warehouse.
 - **No request rate limiting**: a user (or automated client) can call tools as fast as the MCP transport allows. No per-user or per-minute throttle exists. In production, add rate limiting at the transport or API gateway layer.
 - **Single-tenant demo**: there is one DB role, one set of credentials, and no multi-tenant row-level security. All users see all marts data. Production would need tenant isolation.

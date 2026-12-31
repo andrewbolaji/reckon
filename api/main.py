@@ -152,7 +152,7 @@ def call_funnel_summary():
             sum(completed_jobs) as total_completed,
             round(100.0 * sum(booked) / nullif(sum(total_calls), 0), 1) as booking_rate_pct,
             round(100.0 * sum(escalated) / nullif(sum(total_calls), 0), 1) as escalation_rate_pct,
-            round(avg(avg_sentiment), 2) as avg_sentiment
+            round(sum(avg_sentiment * total_calls) / nullif(sum(case when avg_sentiment is not null then total_calls end), 0), 2) as avg_sentiment
         FROM marts.mart_call_funnel
     """)
 
@@ -193,7 +193,7 @@ def revenue_by_service():
             service_description,
             sum(revenue_dollars) as revenue,
             sum(transaction_count) as transactions,
-            round(avg(avg_ticket_dollars), 2) as avg_ticket
+            round(sum(revenue_dollars) / nullif(sum(transaction_count), 0), 2) as avg_ticket
         FROM marts.mart_revenue
         GROUP BY service_description
         ORDER BY revenue DESC

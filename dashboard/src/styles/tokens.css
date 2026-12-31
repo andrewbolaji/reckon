@@ -36,7 +36,6 @@
   --tooltip-border: var(--line-2);
   --tooltip-ink: var(--ink);
   --live: #57e0a0;
-  --live-soft: rgba(87, 224, 160, 0.18);
   --pill-bg: rgba(87, 224, 160, 0.16);
   --r: 18px;
   --gap: 14px;
@@ -80,7 +79,6 @@
   --tooltip-border: var(--line-2);
   --tooltip-ink: var(--ink);
   --live: #57e0a0;
-  --live-soft: rgba(87, 224, 160, 0.18);
   --pill-bg: rgba(87, 224, 160, 0.16);
   --r: 18px;
   --gap: 14px;

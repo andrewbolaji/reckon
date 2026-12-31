@@ -39,7 +39,7 @@ export default function FunnelChart({ data }) {
   return (
     <>
       <ResponsiveContainer width="100%" height={230}>
-        <BarChart data={chartData} barCategoryGap="20%">
+        <BarChart data={chartData} barCategoryGap="20%" margin={{ top: 5, right: 18, bottom: 5, left: 5 }}>
           <XAxis
             dataKey="date"
             stroke={c.faint}
