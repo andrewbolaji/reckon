@@ -29,7 +29,7 @@ jobs:
         run: pytest ingest/tests/ -v
 
       - name: Run copilot unit tests (no DB required)
-        run: pytest copilot/tests/test_trust_gate.py::TestSqlValidation copilot/tests/test_trust_gate.py::TestRowCap copilot/tests/test_tools.py::TestDescribeSchema copilot/tests/test_security.py::TestSqlInjection copilot/tests/test_mcp_trace.py -v
+        run: pytest copilot/tests/test_trust_gate.py::TestSqlValidation copilot/tests/test_trust_gate.py::TestRowCap copilot/tests/test_trust_gate.py::TestMartAge copilot/tests/test_tools.py::TestDescribeSchema copilot/tests/test_security.py::TestSqlInjection copilot/tests/test_mcp_trace.py -v
 
       - name: Set up Node
         uses: actions/setup-node@v7

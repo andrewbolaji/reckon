@@ -1,7 +1,10 @@
 """Tests for the trust gate: freshness checking and SQL validation."""
 
+from datetime import datetime, timedelta, timezone
+
 import pytest
 
+from copilot import trust_gate
 from copilot.trust_gate import check_freshness, validate_sql, apply_row_cap
 from copilot.tests.conftest import requires_db
 
@@ -36,6 +39,29 @@ class TestFreshness:
         result = check_freshness(admin_conn)
         names = {s["name"] for s in result["sources"]}
         assert names == {"aria_calls", "stripe_payments", "jobs"}
+
+
+# --- The age of the numbers, not of the last load (no DB needed) ---
+
+class TestMartAge:
+
+    @pytest.mark.parametrize(
+        "mart_age, fresh, warn", [(2, True, False), (30, True, True), (50, False, False)]
+    )
+    def test_old_mart_counts_even_after_a_good_load(
+        self, monkeypatch, mart_age, fresh, warn
+    ):
+        """A load can work and a dbt test then fail, which leaves the old mart."""
+        def fake_query(conn, sql):
+            age = mart_age if "marts.mart_revenue" in sql else 1
+            return [{"last_loaded": datetime.now(timezone.utc) - timedelta(hours=age)}]
+
+        monkeypatch.setattr(trust_gate, "query", fake_query)
+        result = check_freshness(None)
+        assert (result["fresh"], result["warn"]) == (fresh, warn)
+        if mart_age > 24:
+            assert "stripe_payments" in result["message"]
+            assert "aria_calls" not in result["message"]
 
 
 # --- SQL validation tests (no DB needed) ---

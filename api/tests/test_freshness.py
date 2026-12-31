@@ -6,6 +6,8 @@ The API cannot import the others (its image builds from api/ alone), so this is
 the test that keeps the repeated constants honest.
 """
 
+from datetime import datetime, timedelta, timezone
+
 import main
 
 
@@ -38,11 +40,25 @@ def test_never_loaded_is_stale_not_fresh():
     assert main.classify_age(None) == "stale"
 
 
-def test_every_raw_source_is_checked():
+def test_the_copilot_checks_the_same_tables():
+    from copilot.trust_gate import SOURCES
+
+    assert main.FRESHNESS_SOURCES == SOURCES
+
+
+def test_every_source_is_checked():
     names = {name for name, _ in main.FRESHNESS_SOURCES}
     assert names == {"aria_calls", "stripe_payments", "jobs"}
 
 
-def test_raw_schema_is_quoted_for_redshift():
-    for _, table in main.FRESHNESS_SOURCES:
-        assert table.startswith('"raw".')
+def test_old_mart_is_stale_even_after_a_good_load(monkeypatch):
+    """A load can work and a dbt test then fail, which leaves the old mart."""
+    def fake_query(sql):
+        age = 50 if "marts.mart_revenue" in sql else 1
+        return [{"last_loaded": datetime.now(timezone.utc) - timedelta(hours=age)}]
+
+    monkeypatch.setattr(main, "query", fake_query)
+    result = main.freshness()
+    assert result["status"] == "stale"
+    assert result["age_hours"] == 50.0
+    assert [s["name"] for s in result["sources"] if s["status"] == "stale"] == ["stripe_payments"]

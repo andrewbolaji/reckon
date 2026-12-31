@@ -40,8 +40,8 @@ TOOLS = [
     {
         "name": "check_freshness",
         "description": (
-            "Check how recent the warehouse data is. Returns the last load "
-            "time and freshness status for each data source."
+            "Check how recent the warehouse data is. Returns when the "
+            "data being served was loaded, and its status, for each source."
         ),
         "input_schema": {
             "type": "object",

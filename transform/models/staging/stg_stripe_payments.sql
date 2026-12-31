@@ -13,7 +13,8 @@ cleaned as (
         payment_method,
         customer_email,
         description                     as service_description,
-        metadata_source
+        metadata_source,
+        _loaded_at
     from source
     where payment_id is not null
       and status != 'failed'

@@ -29,7 +29,8 @@
     "miss_rate_pct": 0.0,
     "total_jobs": 1,
     "completed_jobs": 1,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.280005"
    },
    {
     "call_date": "2026-06-16",
@@ -46,7 +47,8 @@
     "miss_rate_pct": 25.0,
     "total_jobs": 3,
     "completed_jobs": 2,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.280005"
    },
    {
     "call_date": "2026-06-17",
@@ -63,7 +65,8 @@
     "miss_rate_pct": 0.0,
     "total_jobs": 4,
     "completed_jobs": 4,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.280005"
    },
    {
     "call_date": "2026-06-18",
@@ -80,7 +83,8 @@
     "miss_rate_pct": 10.0,
     "total_jobs": 3,
     "completed_jobs": 2,
-    "cancelled_jobs": 1
+    "cancelled_jobs": 1,
+    "_loaded_at": "2026-12-31T14:20:14.280005"
    },
    {
     "call_date": "2026-06-19",
@@ -97,7 +101,8 @@
     "miss_rate_pct": 25.0,
     "total_jobs": 2,
     "completed_jobs": 1,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.280005"
    },
    {
     "call_date": "2026-06-20",
@@ -114,7 +119,8 @@
     "miss_rate_pct": 25.0,
     "total_jobs": 1,
     "completed_jobs": 0,
-    "cancelled_jobs": 1
+    "cancelled_jobs": 1,
+    "_loaded_at": "2026-12-31T14:20:14.280005"
    },
    {
     "call_date": "2026-06-21",
@@ -131,7 +137,8 @@
     "miss_rate_pct": 0.0,
     "total_jobs": 2,
     "completed_jobs": 1,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.280005"
    },
    {
     "call_date": "2026-06-22",
@@ -148,7 +155,8 @@
     "miss_rate_pct": 0.0,
     "total_jobs": 2,
     "completed_jobs": 1,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.280005"
    },
    {
     "call_date": "2026-06-23",
@@ -165,7 +173,8 @@
     "miss_rate_pct": 0.0,
     "total_jobs": 5,
     "completed_jobs": 4,
-    "cancelled_jobs": 1
+    "cancelled_jobs": 1,
+    "_loaded_at": "2026-12-31T14:20:14.280005"
    },
    {
     "call_date": "2026-06-24",
@@ -182,7 +191,8 @@
     "miss_rate_pct": 0.0,
     "total_jobs": 1,
     "completed_jobs": 1,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.280005"
    },
    {
     "call_date": "2026-06-25",
@@ -199,7 +209,8 @@
     "miss_rate_pct": 0.0,
     "total_jobs": 0,
     "completed_jobs": 0,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.280005"
    },
    {
     "call_date": "2026-06-26",
@@ -216,7 +227,8 @@
     "miss_rate_pct": 21.4,
     "total_jobs": 8,
     "completed_jobs": 7,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.280005"
    },
    {
     "call_date": "2026-06-27",
@@ -233,7 +245,8 @@
     "miss_rate_pct": 0.0,
     "total_jobs": 3,
     "completed_jobs": 1,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.280005"
    },
    {
     "call_date": "2026-06-28",
@@ -250,7 +263,8 @@
     "miss_rate_pct": 20.0,
     "total_jobs": 1,
     "completed_jobs": 1,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.280005"
    },
    {
     "call_date": "2026-06-29",
@@ -267,7 +281,8 @@
     "miss_rate_pct": 14.3,
     "total_jobs": 3,
     "completed_jobs": 2,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.280005"
    },
    {
     "call_date": "2026-06-30",
@@ -284,7 +299,8 @@
     "miss_rate_pct": 0.0,
     "total_jobs": 3,
     "completed_jobs": 1,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.280005"
    },
    {
     "call_date": "2026-07-01",
@@ -301,7 +317,8 @@
     "miss_rate_pct": 0.0,
     "total_jobs": 5,
     "completed_jobs": 5,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.280005"
    },
    {
     "call_date": "2026-07-02",
@@ -318,7 +335,8 @@
     "miss_rate_pct": 28.6,
     "total_jobs": 0,
     "completed_jobs": 0,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.281188"
    },
    {
     "call_date": "2026-07-03",
@@ -335,7 +353,8 @@
     "miss_rate_pct": 0.0,
     "total_jobs": 2,
     "completed_jobs": 2,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.281188"
    },
    {
     "call_date": "2026-07-04",
@@ -352,7 +371,8 @@
     "miss_rate_pct": 20.0,
     "total_jobs": 3,
     "completed_jobs": 3,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.281188"
    },
    {
     "call_date": "2026-07-05",
@@ -369,7 +389,8 @@
     "miss_rate_pct": 0.0,
     "total_jobs": 5,
     "completed_jobs": 5,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.281188"
    },
    {
     "call_date": "2026-07-06",
@@ -386,7 +407,8 @@
     "miss_rate_pct": 0.0,
     "total_jobs": 4,
     "completed_jobs": 2,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.281188"
    },
    {
     "call_date": "2026-07-07",
@@ -403,7 +425,8 @@
     "miss_rate_pct": 20.0,
     "total_jobs": 2,
     "completed_jobs": 1,
-    "cancelled_jobs": 1
+    "cancelled_jobs": 1,
+    "_loaded_at": "2026-12-31T14:20:14.281188"
    },
    {
     "call_date": "2026-07-08",
@@ -420,7 +443,8 @@
     "miss_rate_pct": 0.0,
     "total_jobs": 2,
     "completed_jobs": 1,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.281188"
    },
    {
     "call_date": "2026-07-09",
@@ -437,7 +461,8 @@
     "miss_rate_pct": 25.0,
     "total_jobs": 1,
     "completed_jobs": 1,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.281188"
    },
    {
     "call_date": "2026-07-10",
@@ -454,7 +479,8 @@
     "miss_rate_pct": 16.7,
     "total_jobs": 3,
     "completed_jobs": 3,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.281188"
    },
    {
     "call_date": "2026-07-11",
@@ -471,7 +497,8 @@
     "miss_rate_pct": 9.1,
     "total_jobs": 6,
     "completed_jobs": 5,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.281188"
    },
    {
     "call_date": "2026-07-12",
@@ -488,7 +515,8 @@
     "miss_rate_pct": 12.5,
     "total_jobs": 1,
     "completed_jobs": 0,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.281188"
    },
    {
     "call_date": "2026-07-13",
@@ -505,7 +533,8 @@
     "miss_rate_pct": 12.5,
     "total_jobs": 4,
     "completed_jobs": 4,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.281188"
    },
    {
     "call_date": "2026-07-14",
@@ -522,7 +551,8 @@
     "miss_rate_pct": 11.1,
     "total_jobs": 2,
     "completed_jobs": 1,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.281188"
    },
    {
     "call_date": "2026-07-15",
@@ -539,7 +569,8 @@
     "miss_rate_pct": 0.0,
     "total_jobs": 1,
     "completed_jobs": 0,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.281188"
    },
    {
     "call_date": "2026-07-16",
@@ -556,7 +587,8 @@
     "miss_rate_pct": 0.0,
     "total_jobs": 0,
     "completed_jobs": 0,
-    "cancelled_jobs": 0
+    "cancelled_jobs": 0,
+    "_loaded_at": "2026-12-31T14:20:14.281188"
    }
   ],
   "revenue": [
@@ -820,19 +852,19 @@
     "sources": [
      {
       "name": "aria_calls",
-      "last_loaded": "2026-12-31T08:26:52.124904+00:00",
+      "last_loaded": "2026-12-31T12:20:34.405994+00:00",
       "age_hours": 2.0,
       "status": "fresh"
      },
      {
       "name": "stripe_payments",
-      "last_loaded": "2026-12-31T08:26:52.124904+00:00",
+      "last_loaded": "2026-12-31T12:20:34.405994+00:00",
       "age_hours": 2.0,
       "status": "fresh"
      },
      {
       "name": "jobs",
-      "last_loaded": "2026-12-31T08:26:52.124904+00:00",
+      "last_loaded": "2026-12-31T12:20:34.405994+00:00",
       "age_hours": 2.0,
       "status": "fresh"
      }
@@ -1082,1112 +1114,512 @@
     "rows": {
      "tool": "query_marts",
      "input": {
-      "sql": "SELECT b.* FROM marts.mart_revenue a CROSS JOIN marts.mart_revenue b LIMIT 5000"
+      "sql": "SELECT b.payment_date, b.service_description, b.revenue_dollars FROM marts.mart_revenue a CROSS JOIN marts.mart_revenue b LIMIT 5000"
      },
      "reply": {
       "data": [
        {
         "payment_date": "2026-06-15",
         "service_description": "water heater replacement",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1664.56",
-        "avg_ticket_dollars": "1664.56",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1664.56"
+        "revenue_dollars": "1664.56"
        },
        {
         "payment_date": "2026-06-16",
         "service_description": "drain cleaning",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "173.96",
-        "avg_ticket_dollars": "173.96",
-        "refund_count": 1,
-        "refund_dollars": "173.96",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "173.96"
        },
        {
         "payment_date": "2026-06-16",
         "service_description": "electrical inspection",
-        "payment_method": "card",
-        "transaction_count": 4,
-        "revenue_dollars": "683.63",
-        "avg_ticket_dollars": "170.91",
-        "refund_count": 2,
-        "refund_dollars": "314.71",
-        "net_revenue_dollars": "368.92"
+        "revenue_dollars": "683.63"
        },
        {
         "payment_date": "2026-06-16",
         "service_description": "plumbing repair",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "466.48",
-        "avg_ticket_dollars": "233.24",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "466.48"
+        "revenue_dollars": "466.48"
        },
        {
         "payment_date": "2026-06-16",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "346.53",
-        "avg_ticket_dollars": "173.27",
-        "refund_count": 2,
-        "refund_dollars": "346.53",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "346.53"
        },
        {
         "payment_date": "2026-06-17",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1362.04",
-        "avg_ticket_dollars": "1362.04",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1362.04"
+        "revenue_dollars": "1362.04"
        },
        {
         "payment_date": "2026-06-17",
         "service_description": "plumbing repair",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "396.08",
-        "avg_ticket_dollars": "198.04",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "396.08"
+        "revenue_dollars": "396.08"
        },
        {
         "payment_date": "2026-06-18",
         "service_description": "panel upgrade",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "657.97",
-        "avg_ticket_dollars": "657.97",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "657.97"
+        "revenue_dollars": "657.97"
        },
        {
         "payment_date": "2026-06-18",
         "service_description": "water heater replacement",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "2457.45",
-        "avg_ticket_dollars": "2457.45",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "2457.45"
+        "revenue_dollars": "2457.45"
        },
        {
         "payment_date": "2026-06-18",
         "service_description": "water heater replacement",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1638.19",
-        "avg_ticket_dollars": "1638.19",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1638.19"
+        "revenue_dollars": "1638.19"
        },
        {
         "payment_date": "2026-06-19",
         "service_description": "drain cleaning",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "116.65",
-        "avg_ticket_dollars": "116.65",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "116.65"
+        "revenue_dollars": "116.65"
        },
        {
         "payment_date": "2026-06-19",
         "service_description": "panel upgrade",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "747.83",
-        "avg_ticket_dollars": "747.83",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "747.83"
+        "revenue_dollars": "747.83"
        },
        {
         "payment_date": "2026-06-19",
         "service_description": "roof leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "964.94",
-        "avg_ticket_dollars": "964.94",
-        "refund_count": 1,
-        "refund_dollars": "964.94",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "964.94"
        },
        {
         "payment_date": "2026-06-20",
         "service_description": "HVAC maintenance",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "488.56",
-        "avg_ticket_dollars": "488.56",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "488.56"
+        "revenue_dollars": "488.56"
        },
        {
         "payment_date": "2026-06-20",
         "service_description": "emergency gas leak",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "854.03",
-        "avg_ticket_dollars": "854.03",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "854.03"
+        "revenue_dollars": "854.03"
        },
        {
         "payment_date": "2026-06-21",
         "service_description": "drain cleaning",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "418.50",
-        "avg_ticket_dollars": "209.25",
-        "refund_count": 1,
-        "refund_dollars": "175.46",
-        "net_revenue_dollars": "243.04"
+        "revenue_dollars": "418.50"
        },
        {
         "payment_date": "2026-06-21",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1959.41",
-        "avg_ticket_dollars": "1959.41",
-        "refund_count": 1,
-        "refund_dollars": "1959.41",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "1959.41"
        },
        {
         "payment_date": "2026-06-21",
         "service_description": "panel upgrade",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "3343.42",
-        "avg_ticket_dollars": "1671.71",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "3343.42"
+        "revenue_dollars": "3343.42"
        },
        {
         "payment_date": "2026-06-21",
         "service_description": "plumbing repair",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "181.95",
-        "avg_ticket_dollars": "181.95",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "181.95"
+        "revenue_dollars": "181.95"
        },
        {
         "payment_date": "2026-06-21",
         "service_description": "thermostat installation",
-        "payment_method": "ach",
-        "transaction_count": 2,
-        "revenue_dollars": "763.87",
-        "avg_ticket_dollars": "381.94",
-        "refund_count": 1,
-        "refund_dollars": "368.36",
-        "net_revenue_dollars": "395.51"
+        "revenue_dollars": "763.87"
        },
        {
         "payment_date": "2026-06-22",
         "service_description": "plumbing repair",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "286.16",
-        "avg_ticket_dollars": "286.16",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "286.16"
+        "revenue_dollars": "286.16"
        },
        {
         "payment_date": "2026-06-23",
         "service_description": "electrical inspection",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "249.85",
-        "avg_ticket_dollars": "249.85",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "249.85"
+        "revenue_dollars": "249.85"
        },
        {
         "payment_date": "2026-06-23",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "612.93",
-        "avg_ticket_dollars": "612.93",
-        "refund_count": 1,
-        "refund_dollars": "612.93",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "612.93"
        },
        {
         "payment_date": "2026-06-23",
         "service_description": "panel upgrade",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "2811.05",
-        "avg_ticket_dollars": "2811.05",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "2811.05"
+        "revenue_dollars": "2811.05"
        },
        {
         "payment_date": "2026-06-23",
         "service_description": "thermostat installation",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "329.93",
-        "avg_ticket_dollars": "329.93",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "329.93"
+        "revenue_dollars": "329.93"
        },
        {
         "payment_date": "2026-06-23",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "281.93",
-        "avg_ticket_dollars": "281.93",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "281.93"
+        "revenue_dollars": "281.93"
        },
        {
         "payment_date": "2026-06-24",
         "service_description": "drain cleaning",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "492.56",
-        "avg_ticket_dollars": "246.28",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "492.56"
+        "revenue_dollars": "492.56"
        },
        {
         "payment_date": "2026-06-24",
         "service_description": "plumbing repair",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "367.19",
-        "avg_ticket_dollars": "367.19",
-        "refund_count": 1,
-        "refund_dollars": "367.19",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "367.19"
        },
        {
         "payment_date": "2026-06-24",
         "service_description": "plumbing repair",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "428.13",
-        "avg_ticket_dollars": "428.13",
-        "refund_count": 1,
-        "refund_dollars": "428.13",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "428.13"
        },
        {
         "payment_date": "2026-06-24",
         "service_description": "roof leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "690.95",
-        "avg_ticket_dollars": "690.95",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "690.95"
+        "revenue_dollars": "690.95"
        },
        {
         "payment_date": "2026-06-24",
         "service_description": "water heater replacement",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1100.58",
-        "avg_ticket_dollars": "1100.58",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1100.58"
+        "revenue_dollars": "1100.58"
        },
        {
         "payment_date": "2026-06-25",
         "service_description": "electrical inspection",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "248.31",
-        "avg_ticket_dollars": "248.31",
-        "refund_count": 1,
-        "refund_dollars": "248.31",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "248.31"
        },
        {
         "payment_date": "2026-06-25",
         "service_description": "panel upgrade",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1914.86",
-        "avg_ticket_dollars": "1914.86",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1914.86"
+        "revenue_dollars": "1914.86"
        },
        {
         "payment_date": "2026-06-25",
         "service_description": "water heater replacement",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1734.03",
-        "avg_ticket_dollars": "1734.03",
-        "refund_count": 1,
-        "refund_dollars": "1734.03",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "1734.03"
        },
        {
         "payment_date": "2026-06-26",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "421.19",
-        "avg_ticket_dollars": "421.19",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "421.19"
+        "revenue_dollars": "421.19"
        },
        {
         "payment_date": "2026-06-26",
         "service_description": "drain cleaning",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "260.14",
-        "avg_ticket_dollars": "260.14",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "260.14"
+        "revenue_dollars": "260.14"
        },
        {
         "payment_date": "2026-06-26",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1097.84",
-        "avg_ticket_dollars": "1097.84",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1097.84"
+        "revenue_dollars": "1097.84"
        },
        {
         "payment_date": "2026-06-26",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "670.44",
-        "avg_ticket_dollars": "335.22",
-        "refund_count": 1,
-        "refund_dollars": "293.71",
-        "net_revenue_dollars": "376.73"
+        "revenue_dollars": "670.44"
        },
        {
         "payment_date": "2026-06-26",
         "service_description": "water heater replacement",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "1385.34",
-        "avg_ticket_dollars": "1385.34",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1385.34"
+        "revenue_dollars": "1385.34"
        },
        {
         "payment_date": "2026-06-27",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "417.89",
-        "avg_ticket_dollars": "417.89",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "417.89"
+        "revenue_dollars": "417.89"
        },
        {
         "payment_date": "2026-06-27",
         "service_description": "panel upgrade",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "1726.15",
-        "avg_ticket_dollars": "1726.15",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1726.15"
+        "revenue_dollars": "1726.15"
        },
        {
         "payment_date": "2026-06-28",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "225.25",
-        "avg_ticket_dollars": "225.25",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "225.25"
+        "revenue_dollars": "225.25"
        },
        {
         "payment_date": "2026-06-28",
         "service_description": "plumbing repair",
-        "payment_method": "card",
-        "transaction_count": 3,
-        "revenue_dollars": "521.27",
-        "avg_ticket_dollars": "173.76",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "521.27"
+        "revenue_dollars": "521.27"
        },
        {
         "payment_date": "2026-06-28",
         "service_description": "roof leak",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "490.67",
-        "avg_ticket_dollars": "490.67",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "490.67"
+        "revenue_dollars": "490.67"
        },
        {
         "payment_date": "2026-06-28",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "596.57",
-        "avg_ticket_dollars": "298.29",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "596.57"
+        "revenue_dollars": "596.57"
        },
        {
         "payment_date": "2026-06-29",
         "service_description": "panel upgrade",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1002.30",
-        "avg_ticket_dollars": "1002.30",
-        "refund_count": 1,
-        "refund_dollars": "1002.30",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "1002.30"
        },
        {
         "payment_date": "2026-06-29",
         "service_description": "plumbing repair",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "313.01",
-        "avg_ticket_dollars": "313.01",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "313.01"
+        "revenue_dollars": "313.01"
        },
        {
         "payment_date": "2026-06-29",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "230.90",
-        "avg_ticket_dollars": "230.90",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "230.90"
+        "revenue_dollars": "230.90"
        },
        {
         "payment_date": "2026-06-30",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "2157.95",
-        "avg_ticket_dollars": "1078.98",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "2157.95"
+        "revenue_dollars": "2157.95"
        },
        {
         "payment_date": "2026-07-01",
         "service_description": "drain cleaning",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "277.98",
-        "avg_ticket_dollars": "277.98",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "277.98"
+        "revenue_dollars": "277.98"
        },
        {
         "payment_date": "2026-07-01",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1469.48",
-        "avg_ticket_dollars": "1469.48",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1469.48"
+        "revenue_dollars": "1469.48"
        },
        {
         "payment_date": "2026-07-02",
         "service_description": "HVAC maintenance",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "394.02",
-        "avg_ticket_dollars": "394.02",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "394.02"
+        "revenue_dollars": "394.02"
        },
        {
         "payment_date": "2026-07-02",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "157.77",
-        "avg_ticket_dollars": "157.77",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "157.77"
+        "revenue_dollars": "157.77"
        },
        {
         "payment_date": "2026-07-03",
         "service_description": "electrical inspection",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "501.00",
-        "avg_ticket_dollars": "250.50",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "501.00"
+        "revenue_dollars": "501.00"
        },
        {
         "payment_date": "2026-07-03",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "641.00",
-        "avg_ticket_dollars": "320.50",
-        "refund_count": 1,
-        "refund_dollars": "241.05",
-        "net_revenue_dollars": "399.95"
+        "revenue_dollars": "641.00"
        },
        {
         "payment_date": "2026-07-04",
         "service_description": "plumbing repair",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "394.39",
-        "avg_ticket_dollars": "394.39",
-        "refund_count": 1,
-        "refund_dollars": "394.39",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "394.39"
        },
        {
         "payment_date": "2026-07-04",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "300.46",
-        "avg_ticket_dollars": "300.46",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "300.46"
+        "revenue_dollars": "300.46"
        },
        {
         "payment_date": "2026-07-04",
         "service_description": "water heater replacement",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "1006.59",
-        "avg_ticket_dollars": "1006.59",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1006.59"
+        "revenue_dollars": "1006.59"
        },
        {
         "payment_date": "2026-07-05",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "429.51",
-        "avg_ticket_dollars": "429.51",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "429.51"
+        "revenue_dollars": "429.51"
        },
        {
         "payment_date": "2026-07-05",
         "service_description": "water heater replacement",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1700.45",
-        "avg_ticket_dollars": "1700.45",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1700.45"
+        "revenue_dollars": "1700.45"
        },
        {
         "payment_date": "2026-07-06",
         "service_description": "plumbing repair",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "448.08",
-        "avg_ticket_dollars": "448.08",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "448.08"
+        "revenue_dollars": "448.08"
        },
        {
         "payment_date": "2026-07-06",
         "service_description": "plumbing repair",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "195.05",
-        "avg_ticket_dollars": "195.05",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "195.05"
+        "revenue_dollars": "195.05"
        },
        {
         "payment_date": "2026-07-07",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "351.37",
-        "avg_ticket_dollars": "351.37",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "351.37"
+        "revenue_dollars": "351.37"
        },
        {
         "payment_date": "2026-07-07",
         "service_description": "drain cleaning",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "321.96",
-        "avg_ticket_dollars": "321.96",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "321.96"
+        "revenue_dollars": "321.96"
        },
        {
         "payment_date": "2026-07-07",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1158.07",
-        "avg_ticket_dollars": "1158.07",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1158.07"
+        "revenue_dollars": "1158.07"
        },
        {
         "payment_date": "2026-07-08",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "385.35",
-        "avg_ticket_dollars": "385.35",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "385.35"
+        "revenue_dollars": "385.35"
        },
        {
         "payment_date": "2026-07-08",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1312.80",
-        "avg_ticket_dollars": "1312.80",
-        "refund_count": 1,
-        "refund_dollars": "1312.80",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "1312.80"
        },
        {
         "payment_date": "2026-07-08",
         "service_description": "water heater replacement",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "4309.42",
-        "avg_ticket_dollars": "2154.71",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "4309.42"
+        "revenue_dollars": "4309.42"
        },
        {
         "payment_date": "2026-07-09",
         "service_description": "HVAC maintenance",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "236.33",
-        "avg_ticket_dollars": "236.33",
-        "refund_count": 1,
-        "refund_dollars": "236.33",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "236.33"
        },
        {
         "payment_date": "2026-07-09",
         "service_description": "plumbing repair",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "443.65",
-        "avg_ticket_dollars": "443.65",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "443.65"
+        "revenue_dollars": "443.65"
        },
        {
         "payment_date": "2026-07-09",
         "service_description": "thermostat installation",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "217.16",
-        "avg_ticket_dollars": "217.16",
-        "refund_count": 1,
-        "refund_dollars": "217.16",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "217.16"
        },
        {
         "payment_date": "2026-07-09",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "255.90",
-        "avg_ticket_dollars": "255.90",
-        "refund_count": 1,
-        "refund_dollars": "255.90",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "255.90"
        },
        {
         "payment_date": "2026-07-10",
         "service_description": "plumbing repair",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "165.02",
-        "avg_ticket_dollars": "165.02",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "165.02"
+        "revenue_dollars": "165.02"
        },
        {
         "payment_date": "2026-07-10",
         "service_description": "water heater replacement",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1654.34",
-        "avg_ticket_dollars": "1654.34",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1654.34"
+        "revenue_dollars": "1654.34"
        },
        {
         "payment_date": "2026-07-11",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "442.32",
-        "avg_ticket_dollars": "442.32",
-        "refund_count": 1,
-        "refund_dollars": "442.32",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "442.32"
        },
        {
         "payment_date": "2026-07-11",
         "service_description": "drain cleaning",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "482.76",
-        "avg_ticket_dollars": "241.38",
-        "refund_count": 2,
-        "refund_dollars": "482.76",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "482.76"
        },
        {
         "payment_date": "2026-07-11",
         "service_description": "drain cleaning",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "165.24",
-        "avg_ticket_dollars": "165.24",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "165.24"
+        "revenue_dollars": "165.24"
        },
        {
         "payment_date": "2026-07-11",
         "service_description": "electrical inspection",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "208.97",
-        "avg_ticket_dollars": "208.97",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "208.97"
+        "revenue_dollars": "208.97"
        },
        {
         "payment_date": "2026-07-12",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "505.57",
-        "avg_ticket_dollars": "505.57",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "505.57"
+        "revenue_dollars": "505.57"
        },
        {
         "payment_date": "2026-07-12",
         "service_description": "drain cleaning",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "158.48",
-        "avg_ticket_dollars": "158.48",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "158.48"
+        "revenue_dollars": "158.48"
        },
        {
         "payment_date": "2026-07-12",
         "service_description": "emergency gas leak",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "933.45",
-        "avg_ticket_dollars": "933.45",
-        "refund_count": 1,
-        "refund_dollars": "933.45",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "933.45"
        },
        {
         "payment_date": "2026-07-12",
         "service_description": "panel upgrade",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "800.01",
-        "avg_ticket_dollars": "800.01",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "800.01"
+        "revenue_dollars": "800.01"
        },
        {
         "payment_date": "2026-07-12",
         "service_description": "plumbing repair",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "390.88",
-        "avg_ticket_dollars": "390.88",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "390.88"
+        "revenue_dollars": "390.88"
        },
        {
         "payment_date": "2026-07-12",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "230.32",
-        "avg_ticket_dollars": "230.32",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "230.32"
+        "revenue_dollars": "230.32"
        },
        {
         "payment_date": "2026-07-13",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "839.46",
-        "avg_ticket_dollars": "839.46",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "839.46"
+        "revenue_dollars": "839.46"
        },
        {
         "payment_date": "2026-07-13",
         "service_description": "panel upgrade",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "2220.08",
-        "avg_ticket_dollars": "2220.08",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "2220.08"
+        "revenue_dollars": "2220.08"
        },
        {
         "payment_date": "2026-07-13",
         "service_description": "plumbing repair",
-        "payment_method": "ach",
-        "transaction_count": 2,
-        "revenue_dollars": "433.44",
-        "avg_ticket_dollars": "216.72",
-        "refund_count": 1,
-        "refund_dollars": "248.15",
-        "net_revenue_dollars": "185.29"
+        "revenue_dollars": "433.44"
        },
        {
         "payment_date": "2026-07-14",
         "service_description": "HVAC maintenance",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "245.68",
-        "avg_ticket_dollars": "245.68",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "245.68"
+        "revenue_dollars": "245.68"
        },
        {
         "payment_date": "2026-07-14",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "336.12",
-        "avg_ticket_dollars": "336.12",
-        "refund_count": 1,
-        "refund_dollars": "336.12",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "336.12"
        },
        {
         "payment_date": "2026-07-14",
         "service_description": "drain cleaning",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "199.72",
-        "avg_ticket_dollars": "199.72",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "199.72"
+        "revenue_dollars": "199.72"
        },
        {
         "payment_date": "2026-07-14",
         "service_description": "electrical inspection",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "212.40",
-        "avg_ticket_dollars": "212.40",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "212.40"
+        "revenue_dollars": "212.40"
        },
        {
         "payment_date": "2026-07-14",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 3,
-        "revenue_dollars": "4061.34",
-        "avg_ticket_dollars": "1353.78",
-        "refund_count": 1,
-        "refund_dollars": "1772.92",
-        "net_revenue_dollars": "2288.42"
+        "revenue_dollars": "4061.34"
        },
        {
         "payment_date": "2026-07-14",
         "service_description": "roof leak",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "481.18",
-        "avg_ticket_dollars": "481.18",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "481.18"
+        "revenue_dollars": "481.18"
        },
        {
         "payment_date": "2026-07-14",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "316.65",
-        "avg_ticket_dollars": "316.65",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "316.65"
+        "revenue_dollars": "316.65"
        },
        {
         "payment_date": "2026-07-14",
         "service_description": "water heater replacement",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "883.99",
-        "avg_ticket_dollars": "883.99",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "883.99"
+        "revenue_dollars": "883.99"
        },
        {
         "payment_date": "2026-07-15",
         "service_description": "drain cleaning",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "328.07",
-        "avg_ticket_dollars": "328.07",
-        "refund_count": 1,
-        "refund_dollars": "328.07",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "328.07"
        },
        {
         "payment_date": "2026-07-15",
         "service_description": "electrical inspection",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "266.30",
-        "avg_ticket_dollars": "266.30",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "266.30"
+        "revenue_dollars": "266.30"
        },
        {
         "payment_date": "2026-07-15",
         "service_description": "plumbing repair",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "417.51",
-        "avg_ticket_dollars": "417.51",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "417.51"
+        "revenue_dollars": "417.51"
        },
        {
         "payment_date": "2026-07-16",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "473.65",
-        "avg_ticket_dollars": "473.65",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "473.65"
+        "revenue_dollars": "473.65"
        },
        {
         "payment_date": "2026-07-16",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1541.84",
-        "avg_ticket_dollars": "1541.84",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1541.84"
+        "revenue_dollars": "1541.84"
        }
       ],
-      "sql": "SELECT * FROM (\nSELECT b.* FROM marts.mart_revenue a CROSS JOIN marts.mart_revenue b LIMIT 5000\n) AS capped LIMIT 100",
+      "sql": "SELECT * FROM (\nSELECT b.payment_date, b.service_description, b.revenue_dollars FROM marts.mart_revenue a CROSS JOIN marts.mart_revenue b LIMIT 5000\n) AS capped LIMIT 100",
       "row_count": 100
      }
     }
@@ -2202,19 +1634,19 @@
     "sources": [
      {
       "name": "aria_calls",
-      "last_loaded": "2026-12-30T04:26:52.124904+00:00",
+      "last_loaded": "2026-12-30T08:20:34.405994+00:00",
       "age_hours": 30.0,
       "status": "warn"
      },
      {
       "name": "stripe_payments",
-      "last_loaded": "2026-12-30T04:26:52.124904+00:00",
+      "last_loaded": "2026-12-30T08:20:34.405994+00:00",
       "age_hours": 30.0,
       "status": "warn"
      },
      {
       "name": "jobs",
-      "last_loaded": "2026-12-30T04:26:52.124904+00:00",
+      "last_loaded": "2026-12-30T08:20:34.405994+00:00",
       "age_hours": 30.0,
       "status": "warn"
      }
@@ -2467,1112 +1899,512 @@
     "rows": {
      "tool": "query_marts",
      "input": {
-      "sql": "SELECT b.* FROM marts.mart_revenue a CROSS JOIN marts.mart_revenue b LIMIT 5000"
+      "sql": "SELECT b.payment_date, b.service_description, b.revenue_dollars FROM marts.mart_revenue a CROSS JOIN marts.mart_revenue b LIMIT 5000"
      },
      "reply": {
       "data": [
        {
         "payment_date": "2026-06-15",
         "service_description": "water heater replacement",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1664.56",
-        "avg_ticket_dollars": "1664.56",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1664.56"
+        "revenue_dollars": "1664.56"
        },
        {
         "payment_date": "2026-06-16",
         "service_description": "drain cleaning",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "173.96",
-        "avg_ticket_dollars": "173.96",
-        "refund_count": 1,
-        "refund_dollars": "173.96",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "173.96"
        },
        {
         "payment_date": "2026-06-16",
         "service_description": "electrical inspection",
-        "payment_method": "card",
-        "transaction_count": 4,
-        "revenue_dollars": "683.63",
-        "avg_ticket_dollars": "170.91",
-        "refund_count": 2,
-        "refund_dollars": "314.71",
-        "net_revenue_dollars": "368.92"
+        "revenue_dollars": "683.63"
        },
        {
         "payment_date": "2026-06-16",
         "service_description": "plumbing repair",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "466.48",
-        "avg_ticket_dollars": "233.24",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "466.48"
+        "revenue_dollars": "466.48"
        },
        {
         "payment_date": "2026-06-16",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "346.53",
-        "avg_ticket_dollars": "173.27",
-        "refund_count": 2,
-        "refund_dollars": "346.53",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "346.53"
        },
        {
         "payment_date": "2026-06-17",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1362.04",
-        "avg_ticket_dollars": "1362.04",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1362.04"
+        "revenue_dollars": "1362.04"
        },
        {
         "payment_date": "2026-06-17",
         "service_description": "plumbing repair",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "396.08",
-        "avg_ticket_dollars": "198.04",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "396.08"
+        "revenue_dollars": "396.08"
        },
        {
         "payment_date": "2026-06-18",
         "service_description": "panel upgrade",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "657.97",
-        "avg_ticket_dollars": "657.97",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "657.97"
+        "revenue_dollars": "657.97"
        },
        {
         "payment_date": "2026-06-18",
         "service_description": "water heater replacement",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "2457.45",
-        "avg_ticket_dollars": "2457.45",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "2457.45"
+        "revenue_dollars": "2457.45"
        },
        {
         "payment_date": "2026-06-18",
         "service_description": "water heater replacement",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1638.19",
-        "avg_ticket_dollars": "1638.19",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1638.19"
+        "revenue_dollars": "1638.19"
        },
        {
         "payment_date": "2026-06-19",
         "service_description": "drain cleaning",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "116.65",
-        "avg_ticket_dollars": "116.65",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "116.65"
+        "revenue_dollars": "116.65"
        },
        {
         "payment_date": "2026-06-19",
         "service_description": "panel upgrade",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "747.83",
-        "avg_ticket_dollars": "747.83",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "747.83"
+        "revenue_dollars": "747.83"
        },
        {
         "payment_date": "2026-06-19",
         "service_description": "roof leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "964.94",
-        "avg_ticket_dollars": "964.94",
-        "refund_count": 1,
-        "refund_dollars": "964.94",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "964.94"
        },
        {
         "payment_date": "2026-06-20",
         "service_description": "HVAC maintenance",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "488.56",
-        "avg_ticket_dollars": "488.56",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "488.56"
+        "revenue_dollars": "488.56"
        },
        {
         "payment_date": "2026-06-20",
         "service_description": "emergency gas leak",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "854.03",
-        "avg_ticket_dollars": "854.03",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "854.03"
+        "revenue_dollars": "854.03"
        },
        {
         "payment_date": "2026-06-21",
         "service_description": "drain cleaning",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "418.50",
-        "avg_ticket_dollars": "209.25",
-        "refund_count": 1,
-        "refund_dollars": "175.46",
-        "net_revenue_dollars": "243.04"
+        "revenue_dollars": "418.50"
        },
        {
         "payment_date": "2026-06-21",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1959.41",
-        "avg_ticket_dollars": "1959.41",
-        "refund_count": 1,
-        "refund_dollars": "1959.41",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "1959.41"
        },
        {
         "payment_date": "2026-06-21",
         "service_description": "panel upgrade",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "3343.42",
-        "avg_ticket_dollars": "1671.71",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "3343.42"
+        "revenue_dollars": "3343.42"
        },
        {
         "payment_date": "2026-06-21",
         "service_description": "plumbing repair",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "181.95",
-        "avg_ticket_dollars": "181.95",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "181.95"
+        "revenue_dollars": "181.95"
        },
        {
         "payment_date": "2026-06-21",
         "service_description": "thermostat installation",
-        "payment_method": "ach",
-        "transaction_count": 2,
-        "revenue_dollars": "763.87",
-        "avg_ticket_dollars": "381.94",
-        "refund_count": 1,
-        "refund_dollars": "368.36",
-        "net_revenue_dollars": "395.51"
+        "revenue_dollars": "763.87"
        },
        {
         "payment_date": "2026-06-22",
         "service_description": "plumbing repair",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "286.16",
-        "avg_ticket_dollars": "286.16",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "286.16"
+        "revenue_dollars": "286.16"
        },
        {
         "payment_date": "2026-06-23",
         "service_description": "electrical inspection",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "249.85",
-        "avg_ticket_dollars": "249.85",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "249.85"
+        "revenue_dollars": "249.85"
        },
        {
         "payment_date": "2026-06-23",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "612.93",
-        "avg_ticket_dollars": "612.93",
-        "refund_count": 1,
-        "refund_dollars": "612.93",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "612.93"
        },
        {
         "payment_date": "2026-06-23",
         "service_description": "panel upgrade",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "2811.05",
-        "avg_ticket_dollars": "2811.05",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "2811.05"
+        "revenue_dollars": "2811.05"
        },
        {
         "payment_date": "2026-06-23",
         "service_description": "thermostat installation",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "329.93",
-        "avg_ticket_dollars": "329.93",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "329.93"
+        "revenue_dollars": "329.93"
        },
        {
         "payment_date": "2026-06-23",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "281.93",
-        "avg_ticket_dollars": "281.93",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "281.93"
+        "revenue_dollars": "281.93"
        },
        {
         "payment_date": "2026-06-24",
         "service_description": "drain cleaning",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "492.56",
-        "avg_ticket_dollars": "246.28",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "492.56"
+        "revenue_dollars": "492.56"
        },
        {
         "payment_date": "2026-06-24",
         "service_description": "plumbing repair",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "367.19",
-        "avg_ticket_dollars": "367.19",
-        "refund_count": 1,
-        "refund_dollars": "367.19",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "367.19"
        },
        {
         "payment_date": "2026-06-24",
         "service_description": "plumbing repair",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "428.13",
-        "avg_ticket_dollars": "428.13",
-        "refund_count": 1,
-        "refund_dollars": "428.13",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "428.13"
        },
        {
         "payment_date": "2026-06-24",
         "service_description": "roof leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "690.95",
-        "avg_ticket_dollars": "690.95",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "690.95"
+        "revenue_dollars": "690.95"
        },
        {
         "payment_date": "2026-06-24",
         "service_description": "water heater replacement",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1100.58",
-        "avg_ticket_dollars": "1100.58",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1100.58"
+        "revenue_dollars": "1100.58"
        },
        {
         "payment_date": "2026-06-25",
         "service_description": "electrical inspection",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "248.31",
-        "avg_ticket_dollars": "248.31",
-        "refund_count": 1,
-        "refund_dollars": "248.31",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "248.31"
        },
        {
         "payment_date": "2026-06-25",
         "service_description": "panel upgrade",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1914.86",
-        "avg_ticket_dollars": "1914.86",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1914.86"
+        "revenue_dollars": "1914.86"
        },
        {
         "payment_date": "2026-06-25",
         "service_description": "water heater replacement",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1734.03",
-        "avg_ticket_dollars": "1734.03",
-        "refund_count": 1,
-        "refund_dollars": "1734.03",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "1734.03"
        },
        {
         "payment_date": "2026-06-26",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "421.19",
-        "avg_ticket_dollars": "421.19",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "421.19"
+        "revenue_dollars": "421.19"
        },
        {
         "payment_date": "2026-06-26",
         "service_description": "drain cleaning",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "260.14",
-        "avg_ticket_dollars": "260.14",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "260.14"
+        "revenue_dollars": "260.14"
        },
        {
         "payment_date": "2026-06-26",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1097.84",
-        "avg_ticket_dollars": "1097.84",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1097.84"
+        "revenue_dollars": "1097.84"
        },
        {
         "payment_date": "2026-06-26",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "670.44",
-        "avg_ticket_dollars": "335.22",
-        "refund_count": 1,
-        "refund_dollars": "293.71",
-        "net_revenue_dollars": "376.73"
+        "revenue_dollars": "670.44"
        },
        {
         "payment_date": "2026-06-26",
         "service_description": "water heater replacement",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "1385.34",
-        "avg_ticket_dollars": "1385.34",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1385.34"
+        "revenue_dollars": "1385.34"
        },
        {
         "payment_date": "2026-06-27",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "417.89",
-        "avg_ticket_dollars": "417.89",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "417.89"
+        "revenue_dollars": "417.89"
        },
        {
         "payment_date": "2026-06-27",
         "service_description": "panel upgrade",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "1726.15",
-        "avg_ticket_dollars": "1726.15",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1726.15"
+        "revenue_dollars": "1726.15"
        },
        {
         "payment_date": "2026-06-28",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "225.25",
-        "avg_ticket_dollars": "225.25",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "225.25"
+        "revenue_dollars": "225.25"
        },
        {
         "payment_date": "2026-06-28",
         "service_description": "plumbing repair",
-        "payment_method": "card",
-        "transaction_count": 3,
-        "revenue_dollars": "521.27",
-        "avg_ticket_dollars": "173.76",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "521.27"
+        "revenue_dollars": "521.27"
        },
        {
         "payment_date": "2026-06-28",
         "service_description": "roof leak",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "490.67",
-        "avg_ticket_dollars": "490.67",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "490.67"
+        "revenue_dollars": "490.67"
        },
        {
         "payment_date": "2026-06-28",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "596.57",
-        "avg_ticket_dollars": "298.29",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "596.57"
+        "revenue_dollars": "596.57"
        },
        {
         "payment_date": "2026-06-29",
         "service_description": "panel upgrade",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1002.30",
-        "avg_ticket_dollars": "1002.30",
-        "refund_count": 1,
-        "refund_dollars": "1002.30",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "1002.30"
        },
        {
         "payment_date": "2026-06-29",
         "service_description": "plumbing repair",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "313.01",
-        "avg_ticket_dollars": "313.01",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "313.01"
+        "revenue_dollars": "313.01"
        },
        {
         "payment_date": "2026-06-29",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "230.90",
-        "avg_ticket_dollars": "230.90",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "230.90"
+        "revenue_dollars": "230.90"
        },
        {
         "payment_date": "2026-06-30",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "2157.95",
-        "avg_ticket_dollars": "1078.98",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "2157.95"
+        "revenue_dollars": "2157.95"
        },
        {
         "payment_date": "2026-07-01",
         "service_description": "drain cleaning",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "277.98",
-        "avg_ticket_dollars": "277.98",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "277.98"
+        "revenue_dollars": "277.98"
        },
        {
         "payment_date": "2026-07-01",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1469.48",
-        "avg_ticket_dollars": "1469.48",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1469.48"
+        "revenue_dollars": "1469.48"
        },
        {
         "payment_date": "2026-07-02",
         "service_description": "HVAC maintenance",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "394.02",
-        "avg_ticket_dollars": "394.02",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "394.02"
+        "revenue_dollars": "394.02"
        },
        {
         "payment_date": "2026-07-02",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "157.77",
-        "avg_ticket_dollars": "157.77",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "157.77"
+        "revenue_dollars": "157.77"
        },
        {
         "payment_date": "2026-07-03",
         "service_description": "electrical inspection",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "501.00",
-        "avg_ticket_dollars": "250.50",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "501.00"
+        "revenue_dollars": "501.00"
        },
        {
         "payment_date": "2026-07-03",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "641.00",
-        "avg_ticket_dollars": "320.50",
-        "refund_count": 1,
-        "refund_dollars": "241.05",
-        "net_revenue_dollars": "399.95"
+        "revenue_dollars": "641.00"
        },
        {
         "payment_date": "2026-07-04",
         "service_description": "plumbing repair",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "394.39",
-        "avg_ticket_dollars": "394.39",
-        "refund_count": 1,
-        "refund_dollars": "394.39",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "394.39"
        },
        {
         "payment_date": "2026-07-04",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "300.46",
-        "avg_ticket_dollars": "300.46",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "300.46"
+        "revenue_dollars": "300.46"
        },
        {
         "payment_date": "2026-07-04",
         "service_description": "water heater replacement",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "1006.59",
-        "avg_ticket_dollars": "1006.59",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1006.59"
+        "revenue_dollars": "1006.59"
        },
        {
         "payment_date": "2026-07-05",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "429.51",
-        "avg_ticket_dollars": "429.51",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "429.51"
+        "revenue_dollars": "429.51"
        },
        {
         "payment_date": "2026-07-05",
         "service_description": "water heater replacement",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1700.45",
-        "avg_ticket_dollars": "1700.45",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1700.45"
+        "revenue_dollars": "1700.45"
        },
        {
         "payment_date": "2026-07-06",
         "service_description": "plumbing repair",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "448.08",
-        "avg_ticket_dollars": "448.08",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "448.08"
+        "revenue_dollars": "448.08"
        },
        {
         "payment_date": "2026-07-06",
         "service_description": "plumbing repair",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "195.05",
-        "avg_ticket_dollars": "195.05",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "195.05"
+        "revenue_dollars": "195.05"
        },
        {
         "payment_date": "2026-07-07",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "351.37",
-        "avg_ticket_dollars": "351.37",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "351.37"
+        "revenue_dollars": "351.37"
        },
        {
         "payment_date": "2026-07-07",
         "service_description": "drain cleaning",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "321.96",
-        "avg_ticket_dollars": "321.96",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "321.96"
+        "revenue_dollars": "321.96"
        },
        {
         "payment_date": "2026-07-07",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1158.07",
-        "avg_ticket_dollars": "1158.07",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1158.07"
+        "revenue_dollars": "1158.07"
        },
        {
         "payment_date": "2026-07-08",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "385.35",
-        "avg_ticket_dollars": "385.35",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "385.35"
+        "revenue_dollars": "385.35"
        },
        {
         "payment_date": "2026-07-08",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1312.80",
-        "avg_ticket_dollars": "1312.80",
-        "refund_count": 1,
-        "refund_dollars": "1312.80",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "1312.80"
        },
        {
         "payment_date": "2026-07-08",
         "service_description": "water heater replacement",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "4309.42",
-        "avg_ticket_dollars": "2154.71",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "4309.42"
+        "revenue_dollars": "4309.42"
        },
        {
         "payment_date": "2026-07-09",
         "service_description": "HVAC maintenance",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "236.33",
-        "avg_ticket_dollars": "236.33",
-        "refund_count": 1,
-        "refund_dollars": "236.33",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "236.33"
        },
        {
         "payment_date": "2026-07-09",
         "service_description": "plumbing repair",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "443.65",
-        "avg_ticket_dollars": "443.65",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "443.65"
+        "revenue_dollars": "443.65"
        },
        {
         "payment_date": "2026-07-09",
         "service_description": "thermostat installation",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "217.16",
-        "avg_ticket_dollars": "217.16",
-        "refund_count": 1,
-        "refund_dollars": "217.16",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "217.16"
        },
        {
         "payment_date": "2026-07-09",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "255.90",
-        "avg_ticket_dollars": "255.90",
-        "refund_count": 1,
-        "refund_dollars": "255.90",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "255.90"
        },
        {
         "payment_date": "2026-07-10",
         "service_description": "plumbing repair",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "165.02",
-        "avg_ticket_dollars": "165.02",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "165.02"
+        "revenue_dollars": "165.02"
        },
        {
         "payment_date": "2026-07-10",
         "service_description": "water heater replacement",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1654.34",
-        "avg_ticket_dollars": "1654.34",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1654.34"
+        "revenue_dollars": "1654.34"
        },
        {
         "payment_date": "2026-07-11",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "442.32",
-        "avg_ticket_dollars": "442.32",
-        "refund_count": 1,
-        "refund_dollars": "442.32",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "442.32"
        },
        {
         "payment_date": "2026-07-11",
         "service_description": "drain cleaning",
-        "payment_method": "card",
-        "transaction_count": 2,
-        "revenue_dollars": "482.76",
-        "avg_ticket_dollars": "241.38",
-        "refund_count": 2,
-        "refund_dollars": "482.76",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "482.76"
        },
        {
         "payment_date": "2026-07-11",
         "service_description": "drain cleaning",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "165.24",
-        "avg_ticket_dollars": "165.24",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "165.24"
+        "revenue_dollars": "165.24"
        },
        {
         "payment_date": "2026-07-11",
         "service_description": "electrical inspection",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "208.97",
-        "avg_ticket_dollars": "208.97",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "208.97"
+        "revenue_dollars": "208.97"
        },
        {
         "payment_date": "2026-07-12",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "505.57",
-        "avg_ticket_dollars": "505.57",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "505.57"
+        "revenue_dollars": "505.57"
        },
        {
         "payment_date": "2026-07-12",
         "service_description": "drain cleaning",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "158.48",
-        "avg_ticket_dollars": "158.48",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "158.48"
+        "revenue_dollars": "158.48"
        },
        {
         "payment_date": "2026-07-12",
         "service_description": "emergency gas leak",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "933.45",
-        "avg_ticket_dollars": "933.45",
-        "refund_count": 1,
-        "refund_dollars": "933.45",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "933.45"
        },
        {
         "payment_date": "2026-07-12",
         "service_description": "panel upgrade",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "800.01",
-        "avg_ticket_dollars": "800.01",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "800.01"
+        "revenue_dollars": "800.01"
        },
        {
         "payment_date": "2026-07-12",
         "service_description": "plumbing repair",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "390.88",
-        "avg_ticket_dollars": "390.88",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "390.88"
+        "revenue_dollars": "390.88"
        },
        {
         "payment_date": "2026-07-12",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "230.32",
-        "avg_ticket_dollars": "230.32",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "230.32"
+        "revenue_dollars": "230.32"
        },
        {
         "payment_date": "2026-07-13",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "839.46",
-        "avg_ticket_dollars": "839.46",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "839.46"
+        "revenue_dollars": "839.46"
        },
        {
         "payment_date": "2026-07-13",
         "service_description": "panel upgrade",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "2220.08",
-        "avg_ticket_dollars": "2220.08",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "2220.08"
+        "revenue_dollars": "2220.08"
        },
        {
         "payment_date": "2026-07-13",
         "service_description": "plumbing repair",
-        "payment_method": "ach",
-        "transaction_count": 2,
-        "revenue_dollars": "433.44",
-        "avg_ticket_dollars": "216.72",
-        "refund_count": 1,
-        "refund_dollars": "248.15",
-        "net_revenue_dollars": "185.29"
+        "revenue_dollars": "433.44"
        },
        {
         "payment_date": "2026-07-14",
         "service_description": "HVAC maintenance",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "245.68",
-        "avg_ticket_dollars": "245.68",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "245.68"
+        "revenue_dollars": "245.68"
        },
        {
         "payment_date": "2026-07-14",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "336.12",
-        "avg_ticket_dollars": "336.12",
-        "refund_count": 1,
-        "refund_dollars": "336.12",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "336.12"
        },
        {
         "payment_date": "2026-07-14",
         "service_description": "drain cleaning",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "199.72",
-        "avg_ticket_dollars": "199.72",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "199.72"
+        "revenue_dollars": "199.72"
        },
        {
         "payment_date": "2026-07-14",
         "service_description": "electrical inspection",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "212.40",
-        "avg_ticket_dollars": "212.40",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "212.40"
+        "revenue_dollars": "212.40"
        },
        {
         "payment_date": "2026-07-14",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 3,
-        "revenue_dollars": "4061.34",
-        "avg_ticket_dollars": "1353.78",
-        "refund_count": 1,
-        "refund_dollars": "1772.92",
-        "net_revenue_dollars": "2288.42"
+        "revenue_dollars": "4061.34"
        },
        {
         "payment_date": "2026-07-14",
         "service_description": "roof leak",
-        "payment_method": "ach",
-        "transaction_count": 1,
-        "revenue_dollars": "481.18",
-        "avg_ticket_dollars": "481.18",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "481.18"
+        "revenue_dollars": "481.18"
        },
        {
         "payment_date": "2026-07-14",
         "service_description": "thermostat installation",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "316.65",
-        "avg_ticket_dollars": "316.65",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "316.65"
+        "revenue_dollars": "316.65"
        },
        {
         "payment_date": "2026-07-14",
         "service_description": "water heater replacement",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "883.99",
-        "avg_ticket_dollars": "883.99",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "883.99"
+        "revenue_dollars": "883.99"
        },
        {
         "payment_date": "2026-07-15",
         "service_description": "drain cleaning",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "328.07",
-        "avg_ticket_dollars": "328.07",
-        "refund_count": 1,
-        "refund_dollars": "328.07",
-        "net_revenue_dollars": "0.00"
+        "revenue_dollars": "328.07"
        },
        {
         "payment_date": "2026-07-15",
         "service_description": "electrical inspection",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "266.30",
-        "avg_ticket_dollars": "266.30",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "266.30"
+        "revenue_dollars": "266.30"
        },
        {
         "payment_date": "2026-07-15",
         "service_description": "plumbing repair",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "417.51",
-        "avg_ticket_dollars": "417.51",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "417.51"
+        "revenue_dollars": "417.51"
        },
        {
         "payment_date": "2026-07-16",
         "service_description": "HVAC maintenance",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "473.65",
-        "avg_ticket_dollars": "473.65",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "473.65"
+        "revenue_dollars": "473.65"
        },
        {
         "payment_date": "2026-07-16",
         "service_description": "emergency gas leak",
-        "payment_method": "card",
-        "transaction_count": 1,
-        "revenue_dollars": "1541.84",
-        "avg_ticket_dollars": "1541.84",
-        "refund_count": 0,
-        "refund_dollars": "0",
-        "net_revenue_dollars": "1541.84"
+        "revenue_dollars": "1541.84"
        }
       ],
-      "sql": "SELECT * FROM (\nSELECT b.* FROM marts.mart_revenue a CROSS JOIN marts.mart_revenue b LIMIT 5000\n) AS capped LIMIT 100",
+      "sql": "SELECT * FROM (\nSELECT b.payment_date, b.service_description, b.revenue_dollars FROM marts.mart_revenue a CROSS JOIN marts.mart_revenue b LIMIT 5000\n) AS capped LIMIT 100",
       "row_count": 100,
       "caveat": "Note: aria_calls: data is 30h old (warn threshold is 24h); stripe_payments: data is 30h old (warn threshold is 24h); jobs: data is 30h old (warn threshold is 24h). Answers reflect data as of those times."
      }
@@ -3588,19 +2420,19 @@
     "sources": [
      {
       "name": "aria_calls",
-      "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+      "last_loaded": "2026-12-29T12:20:34.405994+00:00",
       "age_hours": 50.0,
       "status": "stale"
      },
      {
       "name": "stripe_payments",
-      "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+      "last_loaded": "2026-12-29T12:20:34.405994+00:00",
       "age_hours": 50.0,
       "status": "stale"
      },
      {
       "name": "jobs",
-      "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+      "last_loaded": "2026-12-29T12:20:34.405994+00:00",
       "age_hours": 50.0,
       "status": "stale"
      }
@@ -3618,19 +2450,19 @@
       "sources": [
        {
         "name": "aria_calls",
-        "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+        "last_loaded": "2026-12-29T12:20:34.405994+00:00",
         "age_hours": 50.0,
         "status": "error"
        },
        {
         "name": "stripe_payments",
-        "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+        "last_loaded": "2026-12-29T12:20:34.405994+00:00",
         "age_hours": 50.0,
         "status": "error"
        },
        {
         "name": "jobs",
-        "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+        "last_loaded": "2026-12-29T12:20:34.405994+00:00",
         "age_hours": 50.0,
         "status": "error"
        }
@@ -3646,19 +2478,19 @@
       "sources": [
        {
         "name": "aria_calls",
-        "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+        "last_loaded": "2026-12-29T12:20:34.405994+00:00",
         "age_hours": 50.0,
         "status": "error"
        },
        {
         "name": "stripe_payments",
-        "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+        "last_loaded": "2026-12-29T12:20:34.405994+00:00",
         "age_hours": 50.0,
         "status": "error"
        },
        {
         "name": "jobs",
-        "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+        "last_loaded": "2026-12-29T12:20:34.405994+00:00",
         "age_hours": 50.0,
         "status": "error"
        }
@@ -3674,19 +2506,19 @@
       "sources": [
        {
         "name": "aria_calls",
-        "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+        "last_loaded": "2026-12-29T12:20:34.405994+00:00",
         "age_hours": 50.0,
         "status": "error"
        },
        {
         "name": "stripe_payments",
-        "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+        "last_loaded": "2026-12-29T12:20:34.405994+00:00",
         "age_hours": 50.0,
         "status": "error"
        },
        {
         "name": "jobs",
-        "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+        "last_loaded": "2026-12-29T12:20:34.405994+00:00",
         "age_hours": 50.0,
         "status": "error"
        }
@@ -3704,19 +2536,19 @@
       "sources": [
        {
         "name": "aria_calls",
-        "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+        "last_loaded": "2026-12-29T12:20:34.405994+00:00",
         "age_hours": 50.0,
         "status": "error"
        },
        {
         "name": "stripe_payments",
-        "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+        "last_loaded": "2026-12-29T12:20:34.405994+00:00",
         "age_hours": 50.0,
         "status": "error"
        },
        {
         "name": "jobs",
-        "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+        "last_loaded": "2026-12-29T12:20:34.405994+00:00",
         "age_hours": 50.0,
         "status": "error"
        }
@@ -3734,19 +2566,19 @@
       "sources": [
        {
         "name": "aria_calls",
-        "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+        "last_loaded": "2026-12-29T12:20:34.405994+00:00",
         "age_hours": 50.0,
         "status": "error"
        },
        {
         "name": "stripe_payments",
-        "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+        "last_loaded": "2026-12-29T12:20:34.405994+00:00",
         "age_hours": 50.0,
         "status": "error"
        },
        {
         "name": "jobs",
-        "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+        "last_loaded": "2026-12-29T12:20:34.405994+00:00",
         "age_hours": 50.0,
         "status": "error"
        }
@@ -3756,7 +2588,7 @@
     "rows": {
      "tool": "query_marts",
      "input": {
-      "sql": "SELECT b.* FROM marts.mart_revenue a CROSS JOIN marts.mart_revenue b LIMIT 5000"
+      "sql": "SELECT b.payment_date, b.service_description, b.revenue_dollars FROM marts.mart_revenue a CROSS JOIN marts.mart_revenue b LIMIT 5000"
      },
      "reply": {
       "error": "data_stale",
@@ -3764,19 +2596,19 @@
       "sources": [
        {
         "name": "aria_calls",
-        "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+        "last_loaded": "2026-12-29T12:20:34.405994+00:00",
         "age_hours": 50.0,
         "status": "error"
        },
        {
         "name": "stripe_payments",
-        "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+        "last_loaded": "2026-12-29T12:20:34.405994+00:00",
         "age_hours": 50.0,
         "status": "error"
        },
        {
         "name": "jobs",
-        "last_loaded": "2026-12-29T08:26:52.124904+00:00",
+        "last_loaded": "2026-12-29T12:20:34.405994+00:00",
         "age_hours": 50.0,
         "status": "error"
        }

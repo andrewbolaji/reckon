@@ -13,7 +13,8 @@ cleaned as (
         outcome,
         duration_seconds::int         as duration_seconds,
         sentiment_score::numeric(3,2) as sentiment_score,
-        agent_id
+        agent_id,
+        _loaded_at
     from source
     where call_id is not null
       and timestamp is not null

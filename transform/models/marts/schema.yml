@@ -15,6 +15,10 @@ models:
           - not_null
       - name: booking_rate_pct
         description: "Percentage of calls that resulted in a booking"
+      - name: _loaded_at
+        description: "When the calls behind this row were loaded, so an old table shows its age"
+        tests:
+          - not_null
 
   - name: mart_revenue
     description: >
@@ -25,6 +29,10 @@ models:
         tests:
           - not_null
       - name: revenue_dollars
+        tests:
+          - not_null
+      - name: _loaded_at
+        description: "When the payments behind this row were loaded"
         tests:
           - not_null
 
@@ -42,3 +50,7 @@ models:
           - not_null
       - name: completion_rate_pct
         description: "Percentage of jobs that reached completed status"
+      - name: _loaded_at
+        description: "When the jobs behind this row were loaded"
+        tests:
+          - not_null
