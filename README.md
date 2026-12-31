@@ -55,9 +55,9 @@ Dagster runs the chain on a schedule and retries a failed load. A failed dbt tes
 
 A refusal has to look like a refusal to whoever is watching, too. MCP puts a failed tool call inside a successful response, so status codes alone would count it as an answer:
 
-<img src="docs/img/trace.svg" alt="One request seen two ways. The status code says 200 OK. The trace says the tool call failed because the data is 50 hours old." width="100%">
+<img src="docs/img/trace.svg" alt="One request seen two ways. The status code says 200 OK. The trace marks the call as an error. The reply says why: the data is 50 hours old." width="100%">
 
-Reckon runs over stdio. The [test](copilot/tests/test_mcp_trace.py) sends the same server object a real HTTP request, because that is where this failure hides.
+Reckon runs over stdio. The [test](copilot/tests/test_mcp_trace.py) sends the same server object an HTTP request inside the test process, because that is where this failure hides.
 
 ## Key trade-offs
 

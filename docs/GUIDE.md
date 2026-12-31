@@ -377,10 +377,10 @@ Add this to your `claude_desktop_config.json`:
 
 Safety lives in the tools and the database role, not in the prompt:
 
-1. **DB role enforcement** (load-bearing): the `reckon_reader` Postgres role has `SELECT` on the `marts` schema only. No access to `raw`, `staging`, or system catalogs. Even if the SQL validator misses something, the database blocks it.
+1. **DB role enforcement** (load-bearing): the `reckon_reader` Postgres role has `SELECT` on the `marts` schema only. No access to `raw` or `staging`. Postgres lets every role read its system catalogs, so table and user names are visible. Even if the SQL validator misses something, the database blocks it.
 2. **SQL validator** (defense in depth): rejects DDL, DML, multi-statement input, and references to non-allowlisted tables before the query reaches the database.
 3. **Read-only session**: the connection is set to `READ ONLY` mode, so writes fail even if the role somehow allowed them.
-4. **Row cap and timeout**: maximum 100 rows per query, 5-second timeout. The query is wrapped in an outer `SELECT ... LIMIT 100`, so a `LIMIT` inside it, in a comment or in a text value cannot lift the cap.
+4. **Row cap and timeout**: maximum 100 rows per query, 5-second timeout. The query is wrapped in an outer `SELECT ... LIMIT 100`, so a `LIMIT` inside it, in a comment or in a text value cannot lift the cap. On Redshift, give a sorted query its own `LIMIT`, because an outer query does not promise to keep the inner order.
 5. **Error sanitization**: database errors return a generic message to the user; raw error details (table names, column names, query text) go only to the server-side audit log.
 6. **Parameterized queries**: all tool-generated SQL uses `%s` placeholders. User-supplied filter values never touch the query string.
 7. **Audit log**: every tool call, query, and refusal is logged as structured JSON to stderr.
