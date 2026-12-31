@@ -20,32 +20,25 @@ An AI assistant on top can make that worse. If last night's load failed, it stil
 ## Architecture
 
 ```mermaid
-flowchart LR
-    subgraph Sources
-        A[Call records]
-        B[Payments]
-        C[Service jobs<br/>MongoDB]
-    end
-    A --> I[Python<br/>extractors]
-    B --> I
-    C --> I
+flowchart TB
+    A[Calls] --> I[Python extractors]
+    B[Payments] --> I
+    J[Service jobs] --> I
     I --> L[(Data lake<br/>local or S3)]
     L --> W[(Warehouse<br/>Postgres or Redshift)]
-    W --> D[dbt models<br/>and tests]
-    D --> Q[(Marts)]
+    W --> D[dbt models and tests]
+    D --> Q[(Finished tables)]
     Q --> API[FastAPI] --> UI[React dashboard]
     Q --> MB[Metabase]
-    Q --> G{Fresh and<br/>read-only?}
-    G -->|yes| MCP[MCP server] --> AI[Claude]
-    G -->|no| X[Refuses, and<br/>says why]
-    O[Dagster<br/>schedule and retries] -.-> I
-    O -.-> D
+    Q --> G{Under 48<br/>hours old?}
+    G -->|yes| MCP[Read-only<br/>MCP server] --> AI[Claude answers]
+    G -->|no| X[Refuses and<br/>says why]
 
     classDef guard fill:#c4245a,stroke:#8f1a41,color:#fff
     class D,G guard
 ```
 
-A failed dbt test stops the tables that depend on it. The dashboard keeps the last good numbers and shows their real age.
+Dagster runs the chain on a schedule and retries a failed load. A failed dbt test stops the tables that depend on it. The dashboard keeps the last good numbers and shows their real age.
 
 **Data and hosting.** Calls and payments are generated sample data, and jobs come from a seeded database, so there are no real customers here. Everything runs locally with Docker. The AWS setup (EKS, Redshift Serverless, S3) is written in Terraform and Helm and is not deployed now. It last ran on a test cluster in July 2026, and the deploy path has been hardened since then without a new cloud run.
 
