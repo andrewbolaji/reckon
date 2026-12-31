@@ -46,7 +46,7 @@ flowchart TB
     class X stop
 ```
 
-Dagster runs the chain on a schedule and retries a failed load. A failed dbt test stops the tables that depend on it. The dashboard keeps the last good numbers and shows when the sources last loaded.
+Dagster runs the chain on a schedule and retries a failed load. A failed dbt test stops the tables that depend on it. The dashboard keeps the last good numbers and shows their real age.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/dashboard-dark.png">
@@ -84,6 +84,7 @@ make test
 .venv/bin/python -m pytest -q copilot/tests/test_security.py::TestSqlInjection \
   copilot/tests/test_trust_gate.py::TestSqlValidation \
   copilot/tests/test_trust_gate.py::TestRowCap \
+  copilot/tests/test_trust_gate.py::TestMartAge \
   copilot/tests/test_tools.py::TestDescribeSchema \
   copilot/tests/test_mcp_trace.py
 (cd dashboard && npm ci && npx vitest run)
@@ -92,9 +93,9 @@ make test
 | Check | Last result, 31 December 2026 |
 |---|---|
 | Extractors and loader | 49 passed |
-| Assistant safety rules and traces | 41 passed |
-| API (own environment, `api/requirements.txt`) | 7 passed |
-| Dashboard | 20 passed |
+| Assistant safety rules and traces | 44 passed |
+| API (own environment, `api/requirements.txt`) | 8 passed |
+| Dashboard | 21 passed |
 
 CI also loads the Dagster project, builds and starts all three images, validates Terraform and Helm, and checks that a missing data load raises an alert.
 

@@ -4,6 +4,8 @@ import os
 import pytest
 import psycopg2
 
+MARTS = ("marts.mart_call_funnel", "marts.mart_revenue", "marts.mart_jobs")
+
 
 def _pg_available():
     """Check if the test Postgres instance is reachable."""
@@ -60,42 +62,18 @@ def reader_conn():
     conn.close()
 
 
+def _set_age(conn, hours):
+    """Age every mart inside this connection's open transaction, never committed."""
+    with conn.cursor() as cur:
+        for table in MARTS:
+            cur.execute(f"UPDATE {table} SET _loaded_at = now() - interval '{hours} hours'")
+
+
 @pytest.fixture
 def force_stale(admin_conn):
-    """Force all raw tables to have stale _loaded_at timestamps (50 hours ago)."""
-    cur = admin_conn.cursor()
-    for table in ("raw.aria_calls", "raw.stripe_payments", "raw.jobs"):
-        cur.execute(
-            f"UPDATE {table} SET _loaded_at = now() - interval '50 hours'"
-        )
-    admin_conn.commit()
-    cur.close()
-
-    yield
-
-    # Restore to fresh timestamps
-    cur = admin_conn.cursor()
-    for table in ("raw.aria_calls", "raw.stripe_payments", "raw.jobs"):
-        cur.execute(f"UPDATE {table} SET _loaded_at = now()")
-    admin_conn.commit()
-    cur.close()
+    _set_age(admin_conn, 50)
 
 
 @pytest.fixture
 def force_warn(admin_conn):
-    """Force all raw tables to have warn-level _loaded_at (30 hours ago)."""
-    cur = admin_conn.cursor()
-    for table in ("raw.aria_calls", "raw.stripe_payments", "raw.jobs"):
-        cur.execute(
-            f"UPDATE {table} SET _loaded_at = now() - interval '30 hours'"
-        )
-    admin_conn.commit()
-    cur.close()
-
-    yield
-
-    cur = admin_conn.cursor()
-    for table in ("raw.aria_calls", "raw.stripe_payments", "raw.jobs"):
-        cur.execute(f"UPDATE {table} SET _loaded_at = now()")
-    admin_conn.commit()
-    cur.close()
+    _set_age(admin_conn, 30)

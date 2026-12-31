@@ -310,7 +310,7 @@ Direct query confirmation: `SELECT sum(revenue_dollars), sum(net_revenue_dollars
 
 When the pipeline has not run recently (>48 hours), the copilot refuses to answer rather
 than give stale numbers. Reproduced by running
-`UPDATE raw.aria_calls SET _loaded_at = now() - interval '50 hours'`:
+`UPDATE marts.mart_call_funnel SET _loaded_at = now() - interval '50 hours'`:
 
 ```
 ============================================================
@@ -407,12 +407,12 @@ Safety lives in the tools and the database role, not in the prompt:
 | **Indirect / data-borne prompt injection** (malicious content in warehouse data tricks the LLM) | See residual risks below. |
 | **Data exfiltration** (extracting raw/staging data through the copilot) | `reckon_reader` has no grants on `raw` or `staging` schemas. The SQL validator rejects references to non-allowlisted tables. Row cap limits bulk extraction from marts. |
 | **Privilege escalation** (gaining write access or admin privileges) | Read-only session mode, read-only DB role, no GRANT/ALTER/CREATE permissions. Tested with 5 role-enforcement tests. |
-| **Stale-data trust** (answering with outdated numbers as if current) | Freshness trust gate checks `_loaded_at` timestamps: >48h refuses, 24-48h adds caveat. Gate runs before every data tool. |
+| **Stale-data trust** (answering with outdated numbers as if current) | Freshness trust gate checks `_loaded_at` on the marts, which keep the load time of the rows they were built from: >48h refuses, 24-48h adds caveat. Gate runs before every data tool. |
 | **Information disclosure** (DB error messages leak schema internals) | Error sanitization returns a generic message; raw details go only to the server-side audit log. |
 
 #### Residual risks (stated honestly)
 
-- **The age is the load, not the build**: the gate reads `_loaded_at` on the raw tables. If a load works and a dbt test then fails, the marts keep their old numbers while the age says new. The failed run raises an alert, but the gate does not see it.
+- **The age is the newest load in each table**: a mart that fails its own dbt test has already been rebuilt, so its new numbers show as fresh. The failed run raises an alert, but the gate does not see it. A day that never loaded is hidden once a later day loads, and reloading one old week makes the whole table look new. The other way round, a new window with only failed payments leaves revenue looking old.
 - **Indirect prompt injection**: if an attacker can write data that ends up in a mart (e.g. a malicious service description), the LLM might follow embedded instructions. No runtime content filter is in place. Mitigation depends on input validation upstream of the warehouse.
 - **No request rate limiting**: a user (or automated client) can call tools as fast as the MCP transport allows. No per-user or per-minute throttle exists. In production, add rate limiting at the transport or API gateway layer.
 - **Single-tenant demo**: there is one DB role, one set of credentials, and no multi-tenant row-level security. All users see all marts data. Production would need tenant isolation.
@@ -448,7 +448,7 @@ Every model has dbt tests that enforce:
 - **Uniqueness**: no duplicate `call_id` or `payment_id`
 - **Not-null**: critical fields are always present
 - **Accepted values**: `urgency`, `outcome`, and `status` are constrained to known values
-- **Source freshness**: data older than 24h triggers a warning; older than 48h fails the pipeline
+- **Table age**: a mart may never look newer than the rows it was built from. Past 24h the dashboard and copilot warn; past 48h the copilot refuses
 
 The pipeline uses `dbt build`, which runs tests inline. A failing test stops downstream models from materializing.
 
@@ -471,9 +471,8 @@ dbt's `raw.aria_calls` / `raw.stripe_payments` / `raw.jobs` sources onto the ing
 actually produce them, which is what fuses the two halves into one DAG rather than two.
 
 **Freshness** on the three marts is `FreshnessPolicy.time_window(fail_window=48h,
-warn_window=24h)`, the same thresholds the copilot's trust gate and dbt's own source freshness
-config already enforce (`copilot/trust_gate.py`, `transform/models/staging/sources.yml`), so
-Dagster's idea of stale and the copilot's idea of stale cannot drift apart.
+warn_window=24h)`, the same thresholds as the copilot's trust gate (`copilot/trust_gate.py`).
+Dagster ages the last rebuild; the copilot ages the load behind it.
 
 **Retries** on ingest are exponential with jitter (3 attempts, 2s base delay), so a transient
 source outage recovers on its own before anyone gets paged.
@@ -500,7 +499,8 @@ make dagster-backfill FROM=2026-07-01 TO=2026-07-07
 
 This does a scoped `DELETE ... WHERE <date> BETWEEN ...` then re-inserts, verified by checking
 `_loaded_at`: only the targeted week's rows get a fresh timestamp, every other day's rows (and
-their counts) are untouched.
+their counts) are untouched. It reloads the raw tables only, so the old age stays until the
+marts are rebuilt (`make dagster-run`, or the next daily run).
 
 ### Broken-source demo
 
@@ -527,9 +527,9 @@ What actually happens, in order:
   <img src="img/dagster-alert-firing.png" alt="PipelineRunFailure firing in Prometheus" width="600" />
 </p>
 
-4. The dashboard stays honest about it. `/api/freshness` reports each source's own age, so a
-   source that failed to load shows its true last-good timestamp instead of a fresh badge it
-   didn't earn:
+4. The dashboard stays honest about it. `/api/freshness` ages each source by the mart built
+   from it. No mart was rebuilt, so all three show the age of the last good run instead of a
+   fresh badge they didn't earn. (The picture is older and names only the failed source.)
 
 <p align="center">
   <img src="img/dagster-stale-banner.png" alt="Dashboard showing a stale-but-honest freshness banner" width="720" />

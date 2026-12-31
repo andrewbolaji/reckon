@@ -21,7 +21,8 @@ by_category as (
         round(avg(case when job_status = 'completed' then job_value end), 2)
                                                                  as avg_completed_value,
         round(sum(case when job_status = 'completed' then job_value end), 2)
-                                                                 as total_completed_value
+                                                                 as total_completed_value,
+        max(_loaded_at)                                          as _loaded_at
     from jobs
     group by 1
 )

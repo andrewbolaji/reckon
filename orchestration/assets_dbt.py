@@ -9,8 +9,8 @@ than two:
 
 1. dbt's sources are mapped onto the ingest asset keys, so the raw tables are
    the same nodes ingestion produces.
-2. The marts carry a freshness policy matching the trust gate, so Dagster's idea
-   of stale and the copilot's idea of stale cannot drift apart.
+2. The marts carry a freshness policy with the trust gate's thresholds. Dagster
+   ages the last rebuild; the copilot ages the load behind it.
 """
 
 from collections.abc import Mapping

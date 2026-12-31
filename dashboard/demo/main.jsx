@@ -147,7 +147,7 @@ function Demo() {
         <h1>Ask the data a question. Then make the data old.</h1>
         <p>
           Reckon puts a service business’s calls, payments and jobs in one place, and lets an AI
-          assistant look things up. Before every answer it checks when the data was last loaded.
+          assistant look things up. Before every answer it checks how old the data is.
           The replies below were recorded from its real tools, on sample data.
         </p>
       </header>

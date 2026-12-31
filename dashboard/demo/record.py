@@ -38,7 +38,8 @@ QUESTIONS = {
     "rows": (
         tools.tool_query_marts,
         {
-            "sql": "SELECT b.* FROM marts.mart_revenue a "
+            "sql": "SELECT b.payment_date, b.service_description, b.revenue_dollars "
+            "FROM marts.mart_revenue a "
             "CROSS JOIN marts.mart_revenue b LIMIT 5000"
         },
     ),

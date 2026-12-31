@@ -107,7 +107,7 @@ The copilot lets you ask questions about your business data in plain English. It
 - The copilot connects to the database with a restricted role (`reckon_reader`) that can only SELECT from the marts schema. It cannot read raw data, staging data, or system tables.
 - Every SQL query is validated before execution: no DDL, no DML, no multi-statement input, no tables outside the marts allowlist.
 - Every tool call is logged as structured JSON for audit.
-- The freshness gate checks when the pipeline last loaded data (not when events happened), so the check stays accurate even with fixed seed data.
+- The freshness gate checks when the data behind each table was loaded (not when events happened), so the check stays accurate even with fixed seed data, and a table that was not rebuilt shows its age.
 
 ### Warn vs. error
 

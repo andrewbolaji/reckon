@@ -33,7 +33,10 @@ daily as (
         count(case when outcome = 'missed' then 1 end)     as missed,
         count(case when outcome = 'resolved' then 1 end)   as resolved,
         round(avg(duration_seconds), 1)                as avg_duration_seconds,
-        round(avg(sentiment_score), 2)                 as avg_sentiment
+        round(avg(sentiment_score), 2)                 as avg_sentiment,
+        -- Calls only. A bad jobs load also leaves mart_jobs old, so the jobs age
+        -- covers the job counts here.
+        max(_loaded_at)                                as _loaded_at
     from calls
     group by 1
 )
@@ -53,7 +56,8 @@ select
     round(100.0 * d.missed / nullif(d.total_calls, 0), 1)    as miss_rate_pct,
     coalesce(j.total_jobs, 0)      as total_jobs,
     coalesce(j.completed_jobs, 0)  as completed_jobs,
-    coalesce(j.cancelled_jobs, 0)  as cancelled_jobs
+    coalesce(j.cancelled_jobs, 0)  as cancelled_jobs,
+    d._loaded_at
 from daily d
 left join jobs_agg j on d.call_date = j.call_date
 order by d.call_date

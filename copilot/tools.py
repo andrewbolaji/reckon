@@ -64,7 +64,7 @@ SCHEMA_INFO = {
 
 
 def _gate(admin_conn, freshness_cache: dict | None = None) -> dict | None:
-    """Check freshness using the admin connection (needs raw schema access).
+    """Check freshness using the admin connection.
 
     Returns a refusal dict if data is stale (error threshold), None if ok.
     Caches the result in freshness_cache to avoid repeated queries.
@@ -95,7 +95,7 @@ def _caveat(freshness_cache: dict | None = None) -> str | None:
 
 
 def tool_check_freshness(admin_conn) -> dict:
-    """Check data freshness for all sources. Uses admin conn for raw access."""
+    """Check data freshness for all sources."""
     start = time.time()
     result = check_freshness(admin_conn)
     duration_ms = int((time.time() - start) * 1000)

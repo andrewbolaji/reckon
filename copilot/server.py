@@ -45,7 +45,7 @@ server = MCPServer(
 def _conns():
     """Return (admin_conn, reader_conn).
 
-    admin_conn: full-privilege connection for freshness checks (reads raw schema).
+    admin_conn: full-privilege connection for freshness checks.
     reader_conn: read-only reckon_reader role, restricted to marts schema.
     """
     return get_conn(read_only=False), get_conn(read_only=True)
@@ -66,8 +66,8 @@ def _respond(result: dict) -> CallToolResult:
 def check_freshness() -> CallToolResult:
     """Check how recent the warehouse data is.
 
-    Returns the last load time and freshness status for each data source
-    (aria_calls, stripe_payments, jobs). Use this when the user asks
+    Returns when the data being served was loaded, and its status, for each
+    source (aria_calls, stripe_payments, jobs). Use this when the user asks
     about data recency, or before answering if you are unsure whether
     the data is current.
     """

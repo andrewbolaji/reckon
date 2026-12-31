@@ -22,12 +22,10 @@ export function formatAge(hours) {
   return `${days} days`;
 }
 
-function stalest(sources) {
-  const rank = { fresh: 0, warn: 1, stale: 2 };
-  return (sources || []).reduce(
-    (worst, s) => (worst === null || rank[s.status] > rank[worst.status] ? s : worst),
-    null,
-  );
+// Every source at the worst status. One failed load stops all three tables, so
+// naming only the first would blame the wrong one.
+function behind({ sources, status }) {
+  return (sources || []).filter((s) => s.status === status).map((s) => s.name).join(", ");
 }
 
 /*
@@ -38,15 +36,14 @@ export function describeFreshness(freshness) {
   if (!freshness || !freshness.status) return null;
 
   const age = formatAge(freshness.age_hours);
-  const worst = stalest(freshness.sources);
-  const source = worst && worst.status !== "fresh" ? worst.name : null;
+  const names = behind(freshness);
 
   if (freshness.status === "stale") {
     return {
       level: "stale",
       title: `Data is stale: ${age} old`,
-      detail: source
-        ? `${source} has not loaded since then. These numbers are not current.`
+      detail: names
+        ? `Out of date: ${names}. These numbers are not current.`
         : "These numbers are not current.",
     };
   }
@@ -55,9 +52,9 @@ export function describeFreshness(freshness) {
     return {
       level: "warn",
       title: `Data is ${age} old`,
-      detail: source
-        ? `${source} is behind. The pipeline has not run recently.`
-        : "The pipeline has not run recently.",
+      detail: names
+        ? `Behind: ${names}. The pipeline has not finished recently.`
+        : "The pipeline has not finished recently.",
     };
   }
 

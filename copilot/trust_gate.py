@@ -33,15 +33,18 @@ RAW_STAGING_PATTERN = re.compile(
     re.IGNORECASE,
 )
 
+# Each source is aged by the mart built from it, which keeps the load time of its
+# rows. A load can work and a dbt test then fail: the raw table looks new, but
+# the old mart is still what gets read.
 SOURCES = [
-    ("aria_calls", "raw.aria_calls"),
-    ("stripe_payments", "raw.stripe_payments"),
-    ("jobs", "raw.jobs"),
+    ("aria_calls", "marts.mart_call_funnel"),
+    ("stripe_payments", "marts.mart_revenue"),
+    ("jobs", "marts.mart_jobs"),
 ]
 
 
 def check_freshness(conn) -> dict:
-    """Check data freshness using _loaded_at from raw tables.
+    """Check data freshness using _loaded_at from the marts.
 
     Returns a dict with:
       - fresh: True if all sources are below the error threshold

@@ -19,12 +19,12 @@ from telemetry import init_telemetry
 FRESHNESS_WARN_HOURS = 24
 FRESHNESS_ERROR_HOURS = 48
 
-# "raw" is a reserved word on Redshift, so the schema is always double-quoted
-# (same reason as ingest/loader.py).
+# Each source is aged by the mart built from it, which keeps the load time of its
+# rows, so a mart that was not rebuilt after a load shows its real age.
 FRESHNESS_SOURCES = [
-    ("aria_calls", '"raw".aria_calls'),
-    ("stripe_payments", '"raw".stripe_payments'),
-    ("jobs", '"raw".jobs'),
+    ("aria_calls", "marts.mart_call_funnel"),
+    ("stripe_payments", "marts.mart_revenue"),
+    ("jobs", "marts.mart_jobs"),
 ]
 
 
@@ -90,7 +90,7 @@ def freshness():
 
     The dashboard renders this as a banner so a stale dashboard says it is
     stale instead of quietly presenting old numbers as current. Age is measured
-    from ``_loaded_at``, the moment the pipeline landed the row, not from the
+    from ``_loaded_at``, the moment the pipeline landed the rows, not from the
     event timestamps, which is the same basis the copilot's trust gate uses.
     """
     now = datetime.now(timezone.utc)

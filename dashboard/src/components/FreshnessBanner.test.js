@@ -82,6 +82,15 @@ describe("describeFreshness", () => {
     expect(state.detail).not.toContain("aria_calls");
   });
 
+  it("names every source at the worst status, not just the first", () => {
+    // One failed load stops all three tables, so they go stale together.
+    const names = ["aria_calls", "stripe_payments", "jobs"];
+    const state = describeFreshness(
+      payload("stale", 51, names.map((name) => ({ name, status: "stale" }))),
+    );
+    expect(state.detail).toContain(names.join(", "));
+  });
+
   it("still reports staleness when no source detail came back", () => {
     const state = describeFreshness(payload("stale", 60));
     expect(state.level).toBe("stale");
