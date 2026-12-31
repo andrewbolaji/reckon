@@ -6,6 +6,8 @@
 
 A data platform for a small service business. It joins calls, payments and jobs in one warehouse, then answers plain-English questions and shows the SQL behind each answer.
 
+**[Try it: ask a question, then make the data old](https://andrewbolaji.github.io/reckon/)**
+
 [Operations guide](docs/GUIDE.md) · [Decisions](docs/DECISIONS.md) · [Handbook](docs/HANDBOOK.md) · [Case study](https://andrewbolaji.com/work#reckon)
 
 ## Problem
@@ -44,7 +46,7 @@ flowchart TB
     class X stop
 ```
 
-Dagster runs the chain on a schedule and retries a failed load. A failed dbt test stops the tables that depend on it. The dashboard keeps the last good numbers and shows their real age.
+Dagster runs the chain on a schedule and retries a failed load. A failed dbt test stops the tables that depend on it. The dashboard keeps the last good numbers and shows when the sources last loaded.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/dashboard-dark.png">
@@ -87,12 +89,12 @@ make test
 (cd dashboard && npm ci && npx vitest run)
 ```
 
-| Check | Last result, 30 December 2026 |
+| Check | Last result, 31 December 2026 |
 |---|---|
 | Extractors and loader | 49 passed |
 | Assistant safety rules and traces | 41 passed |
 | API (own environment, `api/requirements.txt`) | 7 passed |
-| Dashboard | 17 passed |
+| Dashboard | 20 passed |
 
 CI also loads the Dagster project, builds and starts all three images, validates Terraform and Helm, and checks that a missing data load raises an alert.
 
