@@ -189,7 +189,7 @@ The copilot lets a non-technical owner ask plain-English questions and get answe
 
 ```bash
 # Install copilot deps
-pip install -r copilot/requirements.txt
+pip install -r copilot/requirements-dev.txt
 
 # Set your API key
 export ANTHROPIC_API_KEY=sk-ant-...
@@ -380,10 +380,11 @@ Safety lives in the tools and the database role, not in the prompt:
 1. **DB role enforcement** (load-bearing): the `reckon_reader` Postgres role has `SELECT` on the `marts` schema only. No access to `raw`, `staging`, or system catalogs. Even if the SQL validator misses something, the database blocks it.
 2. **SQL validator** (defense in depth): rejects DDL, DML, multi-statement input, and references to non-allowlisted tables before the query reaches the database.
 3. **Read-only session**: the connection is set to `READ ONLY` mode, so writes fail even if the role somehow allowed them.
-4. **Row cap and timeout**: maximum 100 rows per query, 5-second timeout. Known gap: a `LIMIT` written inside a SQL comment is counted as a real one, so the row cap can be skipped. The read-only role and the timeout still apply.
+4. **Row cap and timeout**: maximum 100 rows per query, 5-second timeout. The query is wrapped in an outer `SELECT ... LIMIT 100`, so a `LIMIT` inside it, in a comment or in a text value cannot lift the cap.
 5. **Error sanitization**: database errors return a generic message to the user; raw error details (table names, column names, query text) go only to the server-side audit log.
 6. **Parameterized queries**: all tool-generated SQL uses `%s` placeholders. User-supplied filter values never touch the query string.
 7. **Audit log**: every tool call, query, and refusal is logged as structured JSON to stderr.
+8. **Refusals are errors in traces**: MCP reports a failed tool call inside a successful response, so a stale-data refusal used to look like a good answer to any monitor. Refused, rejected and failed calls now return `isError: true`. The MCP SDK then marks the OpenTelemetry span as an error and joins it to the caller's trace through the W3C `traceparent` in `_meta`. No exporter is configured, so spans go nowhere until you add one.
 
 ### Threat Model
 
