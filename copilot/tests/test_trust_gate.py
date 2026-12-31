@@ -128,8 +128,8 @@ class TestSqlValidation:
 class TestRowCap:
 
     def test_adds_limit_when_missing(self):
-        result = apply_row_cap("SELECT * FROM marts.mart_revenue")
-        assert "LIMIT 100" in result
+        result = apply_row_cap("SELECT 1")
+        assert result == "SELECT * FROM (\nSELECT 1\n) AS capped LIMIT 100"
 
     def test_preserves_limit_under_cap(self):
         result = apply_row_cap("SELECT * FROM marts.mart_revenue LIMIT 50")
