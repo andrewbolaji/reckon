@@ -1,15 +1,12 @@
-# Reckon
+<p align="center">
+  <img src="docs/img/hero.png" alt="Reckon. A dashboard of calls and revenue, and the assistant refusing to answer because the data is 50 hours old." width="100%">
+</p>
 
 [![CI](https://github.com/andrewbolaji/reckon/actions/workflows/ci.yml/badge.svg)](https://github.com/andrewbolaji/reckon/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A data platform for a small service business. It joins calls, payments and jobs in one warehouse, then answers plain-English questions and shows the SQL behind each answer.
 
 [Operations guide](docs/GUIDE.md) · [Decisions](docs/DECISIONS.md) · [Handbook](docs/HANDBOOK.md) · [Case study](https://andrewbolaji.com/work#reckon)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/dashboard-dark.png">
-  <img src="docs/img/dashboard-light.png" alt="Reckon dashboard with call funnel and revenue charts">
-</picture>
 
 ## Problem
 
@@ -20,6 +17,7 @@ An AI assistant on top can make that worse. If last night's load failed, it stil
 ## Architecture
 
 ```mermaid
+%%{init: {"theme": "base", "themeVariables": {"fontSize": "16px", "primaryColor": "#1d2521", "primaryTextColor": "#f4f5f2", "primaryBorderColor": "#5b6a62", "lineColor": "#8b949e", "edgeLabelBackground": "#1d2521", "tertiaryTextColor": "#f4f5f2"}}}%%
 flowchart TB
     A[Calls] --> I[Python extractors]
     B[Payments] --> I
@@ -34,11 +32,24 @@ flowchart TB
     G -->|yes| MCP[Read-only<br/>MCP server] --> AI[Claude answers]
     G -->|no| X[Refuses and<br/>says why]
 
-    classDef guard fill:#c4245a,stroke:#8f1a41,color:#fff
+    classDef step fill:#1d2521,stroke:#5b6a62,color:#f4f5f2,stroke-width:1.5px
+    class A,B,J,I,API,MB,MCP,UI step
+    classDef store fill:#17324a,stroke:#4d86b3,color:#f4f5f2,stroke-width:1.5px
+    class L,W,Q store
+    classDef guard fill:#c4245a,stroke:#ff8fb0,color:#ffffff,stroke-width:2px
     class D,G guard
+    classDef good fill:#1b5e40,stroke:#5fd39a,color:#ffffff,stroke-width:1.5px
+    class AI good
+    classDef stop fill:#4a1f2e,stroke:#ff7fa6,color:#ffffff,stroke-width:1.5px
+    class X stop
 ```
 
 Dagster runs the chain on a schedule and retries a failed load. A failed dbt test stops the tables that depend on it. The dashboard keeps the last good numbers and shows their real age.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/dashboard-dark.png">
+  <img src="docs/img/dashboard-light.png" alt="Reckon dashboard with call funnel and revenue charts">
+</picture>
 
 **Data and hosting.** Calls and payments are generated sample data, and jobs come from a seeded database, so there are no real customers here. Everything runs locally with Docker. The AWS setup (EKS, Redshift Serverless, S3) is written in Terraform and Helm and is not deployed now. It last ran on a test cluster in July 2026, and the deploy path has been hardened since then without a new cloud run.
 
