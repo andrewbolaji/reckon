@@ -173,11 +173,8 @@ def validate_sql(sql: str) -> tuple[bool, str]:
 
 
 def apply_row_cap(sql: str, max_rows: int = 100) -> str:
-    """Ensure the query has a LIMIT and it does not exceed max_rows."""
-    limit_match = re.search(r"\bLIMIT\s+(\d+)", sql, re.IGNORECASE)
-    if limit_match:
-        requested = int(limit_match.group(1))
-        if requested > max_rows:
-            sql = sql[:limit_match.start(1)] + str(max_rows) + sql[limit_match.end(1):]
-        return sql
-    return sql.rstrip().rstrip(";") + f" LIMIT {max_rows}"
+    """Cap the rows by wrapping the query, so nothing inside it can lift the cap.
+
+    The closing bracket is on its own line so a trailing comment cannot hide it.
+    """
+    return f"SELECT * FROM (\n{sql.strip()}\n) AS capped LIMIT {max_rows}"
