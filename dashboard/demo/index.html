@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reckon demo: ask the data a question, then make the data old</title>
+    <meta
+      name="description"
+      content="Reckon checks the age of its data before every answer, and refuses when it is over 48 hours old. Try it on sample data."
+    />
+    <meta property="og:title" content="Reckon: ask the data a question, then make the data old" />
+    <meta
+      property="og:description"
+      content="It checks the age of its data before every answer, and refuses when it is over 48 hours old."
+    />
+    <meta property="og:image" content="https://andrewbolaji.github.io/reckon/card.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%236C4CF0'/%3E%3Cpath d='M5 15l4-5 4 3 4-7 3 4' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Same choice the dashboard makes, before first paint.
+      (function () {
+        var t;
+        try { t = localStorage.getItem("reckon-theme"); } catch (e) {}
+        if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = t;
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>This demo needs JavaScript. <a href="https://github.com/andrewbolaji/reckon">Read the code instead</a>.</noscript>
+    <script type="module" src="./main.jsx"></script>
+  </body>
+</html>
