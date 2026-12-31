@@ -137,5 +137,18 @@ class TestRowCap:
 
     def test_caps_limit_over_max(self):
         result = apply_row_cap("SELECT * FROM marts.mart_revenue LIMIT 500")
-        assert "LIMIT 100" in result
-        assert "500" not in result
+        assert result.endswith(") AS capped LIMIT 100")
+
+    @pytest.mark.parametrize("sql", [
+        "SELECT * FROM marts.mart_revenue -- LIMIT 5",
+        "SELECT * FROM marts.mart_revenue /* LIMIT 5 */",
+        "SELECT 'LIMIT 5' AS note, r.* FROM marts.mart_revenue r",
+        "SELECT * FROM marts.mart_revenue WHERE revenue_dollars IN "
+        "(SELECT revenue_dollars FROM marts.mart_revenue LIMIT 5)",
+        "SELECT * FROM marts.mart_revenue LIMIT ALL",
+        "SELECT * FROM marts.mart_revenue FETCH FIRST 5000 ROWS ONLY",
+    ])
+    def test_cap_is_the_last_clause_whatever_the_query_says(self, sql):
+        """The cap sits outside the query, on a line no comment can swallow."""
+        last_line = apply_row_cap(sql).splitlines()[-1]
+        assert last_line == ") AS capped LIMIT 100"
