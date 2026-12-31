@@ -53,6 +53,12 @@ Dagster runs the chain on a schedule and retries a failed load. A failed dbt tes
 
 **Data and hosting.** Calls and payments are generated sample data, and jobs come from a seeded database, so there are no real customers here. Everything runs locally with Docker. The AWS setup (EKS, Redshift Serverless, S3) is written in Terraform and Helm and is not deployed now. It last ran on a test cluster in July 2026, and the deploy path has been hardened since then without a new cloud run.
 
+A refusal has to look like a refusal to whoever is watching, too. MCP puts a failed tool call inside a successful response, so status codes alone would count it as an answer:
+
+<img src="docs/img/trace.svg" alt="One request seen two ways. The status code says 200 OK. The trace says the tool call failed because the data is 50 hours old." width="100%">
+
+Reckon runs over stdio. The [test](copilot/tests/test_mcp_trace.py) sends the same server object a real HTTP request, because that is where this failure hides.
+
 ## Key trade-offs
 
 | Decision | Why | What it costs |
@@ -71,19 +77,20 @@ Needs Python 3.12 and Node 24. No Docker, no database and no API key.
 ```bash
 git clone https://github.com/andrewbolaji/reckon.git && cd reckon
 python3.12 -m venv .venv
-.venv/bin/pip install -r ingest/requirements-dev.txt -r copilot/requirements.txt
+.venv/bin/pip install -r ingest/requirements-dev.txt -r copilot/requirements-dev.txt
 make test
 .venv/bin/python -m pytest -q copilot/tests/test_security.py::TestSqlInjection \
   copilot/tests/test_trust_gate.py::TestSqlValidation \
   copilot/tests/test_trust_gate.py::TestRowCap \
-  copilot/tests/test_tools.py::TestDescribeSchema
+  copilot/tests/test_tools.py::TestDescribeSchema \
+  copilot/tests/test_mcp_trace.py
 (cd dashboard && npm ci && npx vitest run)
 ```
 
 | Check | Last result, 30 December 2026 |
 |---|---|
 | Extractors and loader | 49 passed |
-| Assistant safety rules | 31 passed |
+| Assistant safety rules and traces | 41 passed |
 | API (own environment, `api/requirements.txt`) | 7 passed |
 | Dashboard | 17 passed |
 

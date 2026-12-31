@@ -13,7 +13,7 @@ pip install -r ingest/requirements-dev.txt
 make test                        # pytest ingest/tests, database free
 
 # Copilot safety tests (no database needed)
-pip install -r copilot/requirements.txt
+pip install -r copilot/requirements-dev.txt
 pytest copilot/tests/test_security.py::TestSqlInjection copilot/tests/test_trust_gate.py::TestSqlValidation -q
 
 # Dashboard tests

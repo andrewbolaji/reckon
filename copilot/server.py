@@ -2,7 +2,8 @@
 
 import json
 
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
+from mcp.types import CallToolResult, TextContent
 
 from copilot.db import get_conn
 from copilot.tools import (
@@ -14,7 +15,7 @@ from copilot.tools import (
     tool_revenue_summary,
 )
 
-server = FastMCP(
+server = MCPServer(
     "Reckon Copilot",
     instructions=(
         "You are a business intelligence copilot for a home-services company. "
@@ -50,8 +51,19 @@ def _conns():
     return get_conn(read_only=False), get_conn(read_only=True)
 
 
+def _respond(result: dict) -> CallToolResult:
+    """Send a tool result, marked as an error when the question was refused.
+
+    Without isError a refusal looks like a good answer to every client and trace.
+    """
+    return CallToolResult(
+        content=[TextContent(type="text", text=json.dumps(result, default=str))],
+        isError="error" in result,
+    )
+
+
 @server.tool()
-def check_freshness() -> str:
+def check_freshness() -> CallToolResult:
     """Check how recent the warehouse data is.
 
     Returns the last load time and freshness status for each data source
@@ -62,7 +74,7 @@ def check_freshness() -> str:
     admin_conn = get_conn(read_only=False)
     try:
         result = tool_check_freshness(admin_conn)
-        return json.dumps(result, default=str)
+        return _respond(result)
     finally:
         admin_conn.close()
 
@@ -72,7 +84,7 @@ def revenue_summary(
     date_from: str | None = None,
     date_to: str | None = None,
     group_by: str | None = None,
-) -> str:
+) -> CallToolResult:
     """Get revenue data from Stripe payments.
 
     Args:
@@ -91,7 +103,7 @@ def revenue_summary(
         result = tool_revenue_summary(
             admin_conn, reader_conn, date_from, date_to, group_by, freshness_cache
         )
-        return json.dumps(result, default=str)
+        return _respond(result)
     finally:
         admin_conn.close()
         reader_conn.close()
@@ -101,7 +113,7 @@ def revenue_summary(
 def call_funnel(
     date_from: str | None = None,
     date_to: str | None = None,
-) -> str:
+) -> CallToolResult:
     """Get call funnel metrics from Aria voice agent data.
 
     Args:
@@ -118,7 +130,7 @@ def call_funnel(
         result = tool_call_funnel(
             admin_conn, reader_conn, date_from, date_to, freshness_cache
         )
-        return json.dumps(result, default=str)
+        return _respond(result)
     finally:
         admin_conn.close()
         reader_conn.close()
@@ -127,7 +139,7 @@ def call_funnel(
 @server.tool()
 def job_completion(
     service_category: str | None = None,
-) -> str:
+) -> CallToolResult:
     """Get job completion metrics.
 
     Args:
@@ -143,14 +155,14 @@ def job_completion(
         result = tool_job_completion(
             admin_conn, reader_conn, service_category, freshness_cache
         )
-        return json.dumps(result, default=str)
+        return _respond(result)
     finally:
         admin_conn.close()
         reader_conn.close()
 
 
 @server.tool()
-def query_marts(sql: str) -> str:
+def query_marts(sql: str) -> CallToolResult:
     """Run a read-only SQL query against the marts tables.
 
     Use this only when the other tools (revenue_summary, call_funnel,
@@ -171,14 +183,14 @@ def query_marts(sql: str) -> str:
         result = tool_query_marts(
             admin_conn, reader_conn, sql, freshness_cache
         )
-        return json.dumps(result, default=str)
+        return _respond(result)
     finally:
         admin_conn.close()
         reader_conn.close()
 
 
 @server.tool()
-def describe_schema() -> str:
+def describe_schema() -> CallToolResult:
     """Get the schema of all available mart tables.
 
     Returns table names, column names, column types, and descriptions
@@ -186,7 +198,7 @@ def describe_schema() -> str:
     Use this to understand what data is available before writing a query.
     """
     result = tool_describe_schema()
-    return json.dumps(result, default=str)
+    return _respond(result)
 
 
 def main():
